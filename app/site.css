@@ -453,3 +453,6 @@ body{background:#f5ede0}
 .omx-rcv .omx-btn.big{display:inline-flex;margin-top:22px}
 @media (max-width:860px){.omx-rcv-step{grid-template-columns:1fr;gap:16px}.omx-rcv-step:nth-child(even) .omx-rcv-vis{order:0}.omx-rcv-vis,.omx-rcv-vis img{min-height:220px}.omx-rcv-steps{gap:40px}}
 @media (prefers-reduced-motion:reduce){.omx-rcv .omx-env,.omx-rcv .omx-env *{transition:none!important}}
+/* 나의 이야기 그림 — 얼굴이 왼쪽에 있어 왼쪽 기준으로 자름(11-30) */
+img[src*="journey-self2"]{object-position:22% 50%}
+img[src*="journey-self3"]{object-position:30% 50%}

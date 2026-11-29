@@ -10,6 +10,10 @@ type Story = { h1?: string; heart?: { h2: string; p: string }; page?: { title: s
 const STORIES = storiesData as unknown as Record<string, Story>;
 const pre = { whiteSpace: "pre-line" as const };
 /** 겹치는 이웃 여정을 서로 잇는다(11-30) — 우리 아이 ↔ 사춘기 · 나의 이야기 ↔ 나에게 쓰기(매일 한 줄) */
+/** 예시 한 쪽(펼침)에 맨 위와 다른 그림을 쓰는 여정 — 같은 장면을 더 가까이 */
+const PAGE_IMG: Record<string, { src: string; alt: string }> = {
+  self: { src: "/assets/journey-self2.webp", alt: "젊은 날 같은 등대 앞에서 찍은 자기 사진을 들고 웃는 얼굴, 무릎 위에 펼친 노트" },
+};
 const NEXT_DOOR: Record<string, { t: string; href: string }> = {
   beginnings: { t: "아이가 사춘기라면, 사춘기 아이와 함께", href: "/gift/teen/" },
   teen: { t: "더 어린 날의 이야기라면, 우리 아이 이야기", href: "/gift/beginnings/" },
@@ -109,7 +113,7 @@ function JourneyStory({ j }: { j: JourneyView }) {
           <p className="omx-eyebrow">이런 이야기를 건네게 돼요</p>
           <h2 id={`omx-pg-${j.key}`}>{st.page.title}</h2>
           <figure className="omx-spread">
-            <div className="omx-spread-l"><img src={j.image} alt={j.alt} loading="lazy" width={480} height={360} /><span className="omx-spread-no">01</span></div>
+            <div className="omx-spread-l"><img src={PAGE_IMG[j.key]?.src ?? j.image} alt={PAGE_IMG[j.key]?.alt ?? j.alt} loading="lazy" width={480} height={360} /><span className="omx-spread-no">01</span></div>
             <div className="omx-spread-r"><p className="omx-keep-ch">{st.page.to}</p><p className="omx-words" style={pre}>{st.page.text}</p><p className="omx-spread-by">{st.page.by} · 가상 작성 예시</p><span className="omx-spread-no">02</span></div>
           </figure>
         </section>

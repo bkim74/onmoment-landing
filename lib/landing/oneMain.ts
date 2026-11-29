@@ -12,7 +12,7 @@ export const MAIN_JOURNEYS: MainJourney[] = [
   { key: "beginnings", name: "우리 아이 이야기", moments: "기다림 · 출산 · 첫돌 · 졸업 · 독립 · 결혼", episode: "잘 안 풀린 날에도 같이 걸었지.", who: "부모 → 자녀", image: "journey-baby.webp", alt: "부드러운 담요와 아기 신발 곁에 펼쳐 둔 기록장", tone: "rose" },
   { key: "together", name: "우리 모임 이야기", moments: "모임 · 독서모임 · 여행", episode: "그 사진에서 다 같이 웃었어요.", who: "함께한 사람들 → 서로", image: "journey-together.webp", alt: "햇살 드는 거실 탁자에 둘러앉아 사진을 함께 보고, 적고, 웃는 사람들", tone: "olive" },
   { key: "remember", name: "함께 기억하는 이야기", moments: "삶을 기억하는 모임 · 기일 · 가족의 기억 남기기", episode: "할머니의 “먹고 가”가 생각나요.", who: "가족·지인 → 유가족과 다음 세대", image: "/gift-v6/kit-remember.webp", alt: "할아버지와 함께한 장면들이 담긴 액자와 카드, 봉투", tone: "stone" },
-  { key: "self", name: "나의 이야기", moments: "나의 생일 · 나의 은퇴 · 한 해 마무리 · 인생 전환", episode: "나 먹을 것도 하나 샀다.", who: "지금의 나 → 나", image: "journey-unsure.webp", alt: "창가의 빛과 물 한 잔 옆에 펼쳐진 나만의 기록장", tone: "sand" },
+  { key: "self", name: "나의 이야기", moments: "나의 생일 · 나의 은퇴 · 한 해 마무리 · 인생 전환", episode: "나 먹을 것도 하나 샀다.", who: "지금의 나 → 나", image: "journey-self3.webp", alt: "바닷가 벤치에서 멀리 빨간 등대를 바라보며, 같은 등대 앞에서 찍은 젊은 날의 자기 사진을 들고 웃는 사람", tone: "sand" },
 ];
 
 /** 여정마다 나에게 남기기(11-16 범님: 여정은 하나) — 이야기 선물의 일곱 여정이 유일한 여정이다. 예전 개인 기록 주제는 이 여정 안의 상황으로 들어갔다.
