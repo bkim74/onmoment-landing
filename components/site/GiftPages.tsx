@@ -10,6 +10,10 @@ type Story = { h1?: string; heart?: { h2: string; p: string }; page?: { title: s
 const STORIES = storiesData as unknown as Record<string, Story>;
 const pre = { whiteSpace: "pre-line" as const };
 /** 겹치는 이웃 여정을 서로 잇는다(11-30) — 우리 아이 ↔ 사춘기 · 나의 이야기 ↔ 나에게 쓰기(매일 한 줄) */
+/** 예시 한 쪽(펼침)에 맨 위와 다른 그림을 쓰는 여정 — 같은 장면을 더 가까이 */
+const PAGE_IMG: Record<string, { src: string; alt: string }> = {
+  self: { src: "/assets/journey-self2.webp", alt: "젊은 날 같은 등대 앞에서 찍은 자기 사진을 들고 웃는 얼굴, 무릎 위에 펼친 노트" },
+};
 const NEXT_DOOR: Record<string, { t: string; href: string }> = {
   beginnings: { t: "아이가 사춘기라면, 사춘기 아이와 함께", href: "/gift/teen/" },
   teen: { t: "더 어린 날의 이야기라면, 우리 아이 이야기", href: "/gift/beginnings/" },
@@ -83,6 +87,7 @@ export function GiftHow() {
         <p className="omx-eyebrow">함께 쓰는 법</p>
         <h1>한 사람이 시작하고,<br />여럿이 한 장면씩.</h1>
         <p className="omx-lead">받는 분은 링크 하나로 열어요. 건넨 이야기는 나에게도 남아요.</p>
+        <figure className="omx-one-fig"><img src="/assets/together-write.webp" alt="같은 초대를 받은 세 사람이 부엌 식탁, 퇴근길 버스 창가, 책상 앞에서 각자 한 장면씩 쓰는 모습" width={1536} height={1024} fetchPriority="high" /><figcaption>같은 링크, 각자의 자리에서 한 장면씩</figcaption></figure>
       </section>
       <section className="omx-sec" aria-labelledby="omx-hr-h"><h2 id="omx-hr-h">세 사람의 자리</h2><ul className="omx-roles">{ROLES.map((r) => <li key={r.who}><strong>{r.who}</strong><span>{r.does}</span><em>{r.note}</em></li>)}</ul></section>
       <section className="omx-sec" aria-labelledby="omx-hs-h"><p className="omx-eyebrow">순서</p><h2 id="omx-hs-h">다섯 걸음</h2><Steps /></section>
@@ -108,7 +113,7 @@ function JourneyStory({ j }: { j: JourneyView }) {
           <p className="omx-eyebrow">이런 이야기를 건네게 돼요</p>
           <h2 id={`omx-pg-${j.key}`}>{st.page.title}</h2>
           <figure className="omx-spread">
-            <div className="omx-spread-l"><img src={j.image} alt={j.alt} loading="lazy" width={480} height={360} /><span className="omx-spread-no">01</span></div>
+            <div className="omx-spread-l"><img src={PAGE_IMG[j.key]?.src ?? j.image} alt={PAGE_IMG[j.key]?.alt ?? j.alt} loading="lazy" width={480} height={360} /><span className="omx-spread-no">01</span></div>
             <div className="omx-spread-r"><p className="omx-keep-ch">{st.page.to}</p><p className="omx-words" style={pre}>{st.page.text}</p><p className="omx-spread-by">{st.page.by} · 가상 작성 예시</p><span className="omx-spread-no">02</span></div>
           </figure>
         </section>
@@ -141,6 +146,7 @@ export function ReceiveDay() {
     <section id="receive" className="omx-sec" aria-labelledby="omx-rcv-h">
       <p className="omx-eyebrow">받는 날</p>
       <h2 id="omx-rcv-h">받는 분은, 링크 하나로 펼쳐요.</h2>
+      <figure className="omx-one-fig"><img src="/assets/gift-receive.webp" alt="저녁 거실 소파에서 휴대폰으로 받은 이야기를 읽으며 미소 짓는 어머니" loading="lazy" width={1536} height={1024} /></figure>
       <ul className="omx-roles">
         <li><strong>가입 없이 바로</strong><span>링크를 열면 표지부터 바로 열려요.</span></li>
         <li><strong>한 장씩 넘기며</strong><span>글씨는 읽기 편한 크기로 바꿔 볼 수 있어요.</span></li>
