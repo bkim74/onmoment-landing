@@ -407,3 +407,27 @@ body{background:#f5ede0}
 @media (max-width:860px){.omx-one-path{grid-template-columns:1fr}}
 .omx-nextdoor{display:inline-flex;align-items:center;gap:6px;min-height:48px;margin:0 0 18px;padding:0 18px;border-radius:999px;background:#fffaf1;box-shadow:0 0 0 1.5px #e2c3bd inset;color:#793c36;font-size:16px;text-decoration:none}
 .omx-jhero-txt .omx-quiet{display:flex;width:fit-content}
+
+/* ── 선물의 모습 · 예시(11-30) ── */
+.omx-forms-hero h1{margin:10px 0 0;font:400 clamp(28px,4vw,42px)/1.45 "Noto Serif KR",serif;word-break:keep-all}
+.omx-forms-note{display:inline-block;margin:18px auto 0;padding:10px 16px;border-radius:12px;background:#fbf6ec;box-shadow:0 0 0 1.5px #e3d5bf inset;font-size:16px;line-height:1.6;color:#5a4a3b;word-break:keep-all}
+.omx-forms-now{list-style:none;margin:20px auto 0;padding:0;max-width:960px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;text-align:left}
+.omx-forms-now>li{display:flex;flex-direction:column;gap:6px;padding:0 0 18px;border-radius:14px;overflow:hidden;background:#fffaf1;box-shadow:0 6px 18px rgba(61,40,23,.06)}
+.omx-forms-now>li>strong{padding:6px 18px 0;font:400 20px "Noto Serif KR",serif}
+.omx-forms-now>li>span{padding:0 18px;font-size:15px;line-height:1.7;color:#5a4a3b;word-break:keep-all}
+.omx-forms-vis{display:grid;place-items:center;height:200px;background:#efe4d3}
+.omx-forms-vis .omx-words{margin:0;padding:22px 26px;border-radius:6px;background:#fffdf8;box-shadow:0 10px 24px rgba(61,40,23,.12);font-size:17px;text-align:center}
+.omx-forms-vis .omx-keep-card{width:200px;margin:0}
+.omx-forms-vis .omx-keep-card blockquote{font-size:18px}
+.omx-forms-phone{position:relative;display:flex;flex-direction:column;gap:7px;width:118px;height:176px;padding:20px 14px;border-radius:18px;background:#fffdf8;box-shadow:0 0 0 5px #3d2817,0 12px 26px rgba(61,40,23,.2)}
+.omx-forms-phone span{font-size:10px;color:#793c36}
+.omx-forms-phone strong{font:400 13px/1.4 "Noto Serif KR",serif;color:#3d2817}
+.omx-forms-phone i{display:block;height:1px;background:#e3d5bf}
+.omx-forms-phone em{position:absolute;bottom:10px;right:14px;font-style:normal;font-size:10px;color:#8b6f47}
+.omx-forms-kits{list-style:none;margin:20px auto 0;padding:0;max-width:960px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.omx-forms-kits li{display:flex;flex-direction:column;gap:8px}
+.omx-forms-kits img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;box-shadow:0 8px 22px rgba(61,40,23,.10)}
+.omx-forms-kits span{font:400 16px "Noto Serif KR",serif;color:#5a4a3b}
+@media (max-width:860px){.omx-forms-now{grid-template-columns:1fr;max-width:420px}.omx-forms-kits{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.omx-forms-vis{height:228px}
+.omx-forms-phone strong{word-break:keep-all}

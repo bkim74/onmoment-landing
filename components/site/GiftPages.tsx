@@ -36,7 +36,7 @@ export function GiftHub() {
         <ul className="omx-jcards">{JOURNEY_VIEWS.map((j) => (
           <li key={j.key}><a href={`/gift/${j.key}/`}><img src={j.image} alt="" loading="lazy" width={480} height={360} /><span className="omx-jc-t">{j.name}</span><span className="omx-jc-m">{j.moments}</span></a></li>
         ))}</ul>
-        <p className="omx-sec-note">{PRODUCT_NOTE}</p>
+        <p className="omx-sec-note">{PRODUCT_NOTE} <a href="/gift/forms/">선물의 모습 보기 →</a></p>
       </section>
       <section className="omx-sec" aria-labelledby="omx-gs-h"><p className="omx-eyebrow">이렇게 만들어져요</p><h2 id="omx-gs-h">다섯 걸음이면 건넬 수 있어요</h2><Steps /><a className="omx-quiet" href="/gift/how/">함께 쓰는 법 자세히 →</a></section>
       <HomeClose />
@@ -60,7 +60,7 @@ export function JourneyPage({ j }: { j: JourneyView }) {
         <figure className="omx-jhero-fig"><img src={j.image} alt={j.alt} width={760} height={560} /><figcaption>“{j.episode}” · 가상 예시 장면</figcaption></figure>
       </section>
       <JourneyStory j={j} />
-      <section className="omx-sec" aria-labelledby="omx-js-h"><p className="omx-eyebrow">이렇게 만들어져요</p><h2 id="omx-js-h">한 장면부터, 다섯 걸음</h2><Steps /><p className="omx-sec-note">{PRODUCT_NOTE}</p></section>
+      <section className="omx-sec" aria-labelledby="omx-js-h"><p className="omx-eyebrow">이렇게 만들어져요</p><h2 id="omx-js-h">한 장면부터, 다섯 걸음</h2><Steps /><p className="omx-sec-note">{PRODUCT_NOTE} <a href="/gift/forms/">선물의 모습 보기 →</a></p></section>
       <section className="omx-sec" aria-labelledby="omx-jr-h">
         <h2 id="omx-jr-h">세 사람의 자리</h2>
         <ul className="omx-roles">{ROLES.map((r) => <li key={r.who}><strong>{r.who}</strong><span>{r.does}</span><em>{r.note}</em></li>)}</ul>
