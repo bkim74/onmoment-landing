@@ -318,3 +318,21 @@ body{background:#f5ede0}
 .omx-strips img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 8px 22px rgba(61,40,23,.10)}
 .omx-strips span{font:400 16px "Noto Serif KR",serif;color:#5a4a3b}
 @media (max-width:860px){.omx-photo-cards{grid-template-columns:1fr}.omx-twobooks{grid-template-columns:1fr;gap:20px}.omx-twobooks figure{max-width:320px;margin:0 auto}.omx-roles-4{grid-template-columns:1fr!important}}
+
+/* ── 세 가지 쓰기 · 공통 띠(11-30) ── */
+.omx-band{border-top:1px solid rgba(138,110,74,.18);background:#f8f1e6}
+.omx-ways-list{list-style:none;margin:20px auto 0;padding:0;max-width:960px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;text-align:left}
+.omx-ways-list a{display:flex;flex-direction:column;gap:6px;height:100%;padding:18px 18px 20px;border-radius:14px;background:#fffaf1;box-shadow:0 0 0 1.5px #dccbb0 inset,0 6px 18px rgba(61,40,23,.05);color:#3d2817;text-decoration:none}
+.omx-ways-list li.give a{box-shadow:0 0 0 1.5px #e2c3bd inset,0 6px 18px rgba(61,40,23,.05)}
+.omx-ways-list a[aria-current="page"]{box-shadow:0 0 0 2px #793c36 inset}
+.omx-ways-list a:hover{box-shadow:0 0 0 1.5px #793c36 inset,0 8px 22px rgba(61,40,23,.08)}
+.omx-ways-list .omx-one-dot{width:36px;height:36px;font-size:15px}
+.omx-ways-list strong{font:400 20px/1.4 "Noto Serif KR",serif}
+.omx-ways-list a>span:last-child{font-size:15px;line-height:1.65;color:#5a4a3b;word-break:keep-all}
+@media (max-width:860px){.omx-ways-list{grid-template-columns:1fr;max-width:420px}}
+/* 펼치는 지도 — 세 길 */
+.omx-roads{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+.omx-road.together .omx-road-t{color:#5f6b4a}
+.omx-road.together ol::before{border-color:#b9c2a3}
+.omx-road.together a{box-shadow:0 0 0 1.5px #ccd3ba inset,0 4px 12px rgba(61,40,23,.06)}
+@media (max-width:520px){.omx-road a{padding:8px 8px;min-height:52px}.omx-road strong{font-size:15px!important;word-break:keep-all}.omx-road a>span{display:none}}

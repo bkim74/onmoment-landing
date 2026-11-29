@@ -23,14 +23,14 @@ export default function MapSheet() {
         <div id="omx-map-sheet" className="omx-sheet" role="dialog" aria-modal="true" aria-label="온순간 지도">
           <div className="omx-sheet-in">
             <p className="omx-sheet-h">어디로 걸어 볼까요?</p>
-            <p className="omx-sheet-sub">두 길은 결국 한 곳에서 만나요.</p>
+            <p className="omx-sheet-sub">세 길은 결국 한 곳에서 만나요.</p>
             <div className="omx-roads">
-              {[ROADS.self, ROADS.give].map((r, ri) => (
-                <div key={r.title} className={`omx-road ${ri ? "give" : "self"}`}>
+              {(["self", "give", "together"] as const).map((k) => { const r = ROADS[k]; return (
+                <div key={r.title} className={`omx-road ${k}`}>
                   <p className="omx-road-t">{r.title}</p>
                   <ol>{r.stops.map((s) => <li key={s.t}><a href={s.href} onClick={() => setOpen(false)}><strong>{s.t}</strong><span>{s.l}</span></a></li>)}</ol>
                 </div>
-              ))}
+              ); })}
             </div>
             <a className="omx-meet" href={ROADS.meet.href} onClick={() => setOpen(false)}><strong>{ROADS.meet.t}</strong><span>{ROADS.meet.l}</span></a>
             <nav aria-label="온순간 알아보기" className="omx-sheet-more">{ROADS.more.map((l) => <a key={l.href} href={l.href}>{l.label}</a>)}</nav>
