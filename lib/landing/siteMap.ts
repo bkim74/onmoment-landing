@@ -87,7 +87,7 @@ export const ROADS = {
     { href: "/gift/how/", t: "함께 쓰기", l: "가족이 각자 휴대폰으로" },
     { href: "/gift/", t: "이야기 선물", l: "골라서 한 권으로" },
   ] },
-  meet: { href: "/#receive", t: "받는 날 · 간직", l: "건넨 이야기는 나에게도 남아요" },
+  meet: { href: "/gift/how/", t: "받는 날 · 간직", l: "건넨 이야기는 나에게도 남아요" },
   more: [
     { href: "/story/", label: "온순간 이야기" },
     { href: "/principles/", label: "기록을 대하는 방식" },
@@ -102,7 +102,7 @@ export const TOUR: { t: string; l: string; href: string; go: string }[] = [
   { t: "간직하는 한 장", l: "고른 장면이 날짜 도장과 함께 카드로", href: "/keepsakes/", go: "간직하는 한 장" },
   { t: "함께 쓰기", l: "초대하면 가족이 각자 휴대폰으로", href: "/gift/how/", go: "함께 쓰는 법" },
   { t: "이야기 선물", l: "모인 장면을 골라 소중한 분에게 한 권으로", href: "/#who", go: "누구에게 건넬까요" },
-  { t: "받는 날", l: "링크 하나로 열리고, 책은 손에 남아요", href: "/#receive", go: "받는 날 보기" },
+  { t: "받는 날", l: "링크 하나로 열리고, 건넨 이야기는 나에게도 남아요", href: "/gift/how/", go: "받는 날 보기" },
 ];
 
 /** B · 누구와의 여정 — 받는 분 별자리(여정 이름 · 때 · 예시는 MAIN_JOURNEYS 그대로) */

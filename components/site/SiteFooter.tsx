@@ -23,7 +23,7 @@ export default function SiteFooter() {
             </div>
           ))}
         </nav>
-        <p className="omx-fine">지금은 누구나 시작할 수 있는 무료 시범 운영 중이에요. 페이지의 이야기와 이미지는 가상 예시예요. 유료 요금제와 종이책 주문은 준비하고 있으며, 확정 조건은 시작 전에 안내해요. © 2026 OnMoment</p>
+        <p className="omx-fine">지금은 누구나 무료로 시작할 수 있어요. 페이지의 이야기와 이미지는 가상 예시예요. © 2026 OnMoment</p>
       </div>
     </footer>
   );

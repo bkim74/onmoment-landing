@@ -149,7 +149,7 @@ function HeroEnvelopeSection({
     <section className="flex min-h-[100svh] flex-col items-center justify-center px-6 py-16">
       <div className="mx-auto flex w-full max-w-[400px] flex-col items-center text-center">
         <Reveal>
-          <p className="eyebrow om-keep">온순간 · Soul Oasis</p>
+          <p className="eyebrow om-keep">온순간</p>
         </Reveal>
 
         {/* 봉투 — 장식 비주얼, 상태는 카피·CTA가 전달. 열리면 작아지며 자리를 내어줌 */}
