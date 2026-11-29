@@ -56,7 +56,7 @@ export default function Home() {
             <WhoMap />
             <OneStory image />
             <HomeFaq />
-            <HomeClose />
+            <HomeClose image />
             {/* 예전 홈 구역(11-16 하나의 메인 · gift-v5 결)은 톤이 달라 홈에서 내렸다(11-30 범님: 한 페이지 한 톤). 예전 주소의 앵커는 여기로 닿게 둔다 */}
             <div className="omx-anchors"><span id="book" className="omx-anchor" aria-hidden="true" /><span id="tour" className="omx-anchor" aria-hidden="true" /><span id="features" className="omx-anchor" aria-hidden="true" /><span id="book-event" className="omx-anchor" aria-hidden="true" /><span id="first-experience" className="omx-anchor" aria-hidden="true" /><span id="first-page" className="omx-anchor" aria-hidden="true" /><span id="gifts" className="omx-anchor" aria-hidden="true" /><span id="how" className="omx-anchor" aria-hidden="true" /><span id="journeys" className="omx-anchor" aria-hidden="true" /><span id="my-story" className="omx-anchor" aria-hidden="true" /><span id="offering" className="omx-anchor" aria-hidden="true" /><span id="one-story" className="omx-anchor" aria-hidden="true" /><span id="packages" className="omx-anchor" aria-hidden="true" /><span id="receive" className="omx-anchor" aria-hidden="true" /></div>
           </main>
