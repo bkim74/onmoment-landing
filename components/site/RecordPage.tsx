@@ -5,8 +5,8 @@ import { START } from "@/lib/landing/siteMap";
 
 const DAY = [
   { t: "낮, 한 장면 담기", l: "글로, 사진으로, 말로 해도 글로 적혀요. 잘 쓰려고 애쓰지 않아도 돼요.", img: "/assets/journey-pilgrim.webp", alt: "햇살 드는 산책길 돌담 위에 펼쳐 둔 노트" },
-  { t: "밤, 한 편으로 간직", l: "고른 장면에 물음 하나. 한 편으로 엮어 카드 한 장으로 남아요.", img: "/assets/journey-retire.webp", alt: "창가에 놓인 책과 안경, 꽃" },
-  { t: "아침, 어제의 한 줄", l: "어제 남긴 한 줄이 아침에 돌아와요. 하루가 이어져요.", img: "/assets/journey-unsure.webp", alt: "아침 창가의 물 한 잔과 펼친 노트" },
+  { t: "밤, 한 편으로 간직", l: "고른 장면에 물음 하나. 한 편으로 엮어 카드 한 장으로 남아요.", img: "/assets/record-night.webp", alt: "밤, 스탠드 불빛 아래 펼친 노트와 날짜 도장이 찍힌 작은 카드, 차 한 잔" },
+  { t: "아침, 어제의 한 줄", l: "어제 남긴 한 줄이 아침에 돌아와요. 하루가 이어져요.", img: "/assets/record-morning.webp", alt: "이른 아침 커튼 사이 햇살, 침대 곁 탁자 위 접힌 쪽지와 물 한 잔, 작은 꽃" },
 ];
 
 export default function RecordPage() {
