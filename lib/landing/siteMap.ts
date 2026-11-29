@@ -13,7 +13,7 @@ export type MapLink = { href: string; label: string; short?: string; match?: str
 export const TOP_MAP: MapLink[] = [
   { href: "/record/", label: "나에게 쓰기", short: "나에게", match: ["/record/", "/keepsakes/", "/first-page-kit/"] },
   { href: "/gift/", label: "너에게 쓰기", short: "너에게", match: ["/gift/", "/journeys/"] },
-  { href: "/gift/how/", label: "함께 쓰기", short: "함께", match: ["/gift/how/", "/gift/together/", "/gift/remember/"] },
+  { href: "/gift/how/", label: "함께 쓰기", short: "함께", match: ["/gift/how/", "/gift/receive/", "/gift/together/", "/gift/remember/"] },
   { href: "/story/", label: "온순간 이야기", short: "소개", match: ["/story/", "/principles/", "/value/", "/compare/"] },
   { href: "/journal/", label: "저널", match: ["/journal/"] },
   { href: "/notice/", label: "공지", match: ["/notice/"] },
@@ -32,7 +32,7 @@ export const FOOT_MAP: { title: string; lead?: string; chips?: MapLink[]; links:
     links: [{ href: "/gift/", label: "이야기 선물" }, { href: "/gift/forms/", label: "선물의 모습 · 예시" }],
   },
   { title: "나에게 쓰기", links: [{ href: "/record/", label: "오늘 한 장" }, { href: "/keepsakes/", label: "간직하는 한 장" }, { href: "/first-page-kit/", label: "나의 첫 쪽" }] },
-  { title: "함께 쓰기", links: [{ href: "/gift/how/", label: "함께 쓰는 법" }, { href: "/gift/together/", label: "모임" }, { href: "/gift/remember/", label: "함께 기억" }] },
+  { title: "함께 쓰기", links: [{ href: "/gift/how/", label: "함께 쓰는 법" }, { href: "/gift/receive/", label: "받는 날 · 간직" }, { href: "/gift/together/", label: "모임" }, { href: "/gift/remember/", label: "함께 기억" }] },
   { title: "온순간", links: [{ href: "/story/", label: "온순간의 이야기" }, { href: "/principles/", label: "기록을 대하는 방식" }, { href: "/journal/", label: "온순간 저널" }, { href: "/notice/", label: "공지" }] },
   { title: "안내", links: [{ href: "/privacy/", label: "개인정보 처리방침" }, { href: "/terms/", label: "이용약관" }] },
 ];
@@ -63,7 +63,7 @@ export const ROADS = {
     { href: "/gift/together/", t: "모임", l: "이번 주 한 장면을 나눠요" },
     { href: "/gift/remember/", t: "함께 기억", l: "서로 다른 장면으로 한 사람을" },
   ] },
-  meet: { href: "/gift/how/#receive", t: "받는 날 · 간직", l: "건넨 이야기는 나에게도 남아요" },
+  meet: { href: "/gift/receive/", t: "받는 날 · 간직", l: "건넨 이야기는 나에게도 남아요" },
   more: [
     { href: "/story/", label: "온순간 이야기" },
     { href: "/principles/", label: "기록을 대하는 방식" },
@@ -79,7 +79,7 @@ export const TOUR: { t: string; l: string; href: string; go: string }[] = [
   { t: "간직하는 한 장", l: "고른 장면이 날짜 도장과 함께 카드로", href: "/keepsakes/", go: "간직하는 한 장" },
   { t: "함께 쓰기", l: "초대하면 가족이 각자 휴대폰으로", href: "/gift/how/", go: "함께 쓰기" },
   { t: "이야기 선물", l: "모인 장면을 골라 소중한 분에게 한 권으로", href: "/#who", go: "누구에게 건넬까요" },
-  { t: "받는 날", l: "링크 하나로 열리고, 건넨 이야기는 나에게도 남아요", href: "/gift/how/#receive", go: "받는 날 보기" },
+  { t: "받는 날", l: "링크 하나로 열리고, 건넨 이야기는 나에게도 남아요", href: "/gift/receive/", go: "받는 날 보기" },
 ];
 
 /** B · 누구와의 여정 — 받는 분 별자리(여정 이름 · 때 · 예시는 MAIN_JOURNEYS 그대로) */

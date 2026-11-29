@@ -148,6 +148,7 @@ export function ReceiveDay() {
         <li><strong>나에게도 간직돼요</strong><span>건넨 이야기는 내 기록에 그대로 남아, 언제든 다시 펼쳐요.</span></li>
       </ul>
       <p className="omx-sec-note">마음을 전하는 사람은 받는 사람의 기쁨을 실제보다 작게 예상하는 경우가 많았어요. (Kumar &amp; Epley, 2018, Psychological Science)</p>
+      <a className="omx-chipbtn" href="/gift/receive/">받는 날 · 간직 자세히 →</a>
     </section>
   );
 }

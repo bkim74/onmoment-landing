@@ -58,7 +58,7 @@ export default function GiftForms() {
       <section className="omx-sec" aria-labelledby="omx-fm-go">
         <h2 id="omx-fm-go">어떤 모습이든, 시작은 같아요</h2>
         <p className="omx-lead">오늘 떠오른 한 장면을 내 말로 남기는 것부터. 무엇을 건네고 무엇을 남길지는 내가 정해요.</p>
-        <div className="omx-chips-row"><a className="omx-chipbtn" href="/gift/">누구에게 건넬까요? →</a><a className="omx-chipbtn" href="/gift/how/#receive">받는 날 보기 →</a></div>
+        <div className="omx-chips-row"><a className="omx-chipbtn" href="/gift/">누구에게 건넬까요? →</a><a className="omx-chipbtn" href="/gift/receive/">받는 날 보기 →</a></div>
       </section>
       <HomeClose />
     </main>
