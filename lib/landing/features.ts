@@ -20,7 +20,13 @@ export const FEATURES: Feature[] = [
   { key: "cowrite", group: "together", state: "now", title: "함께 쓰기", line: "초대 링크 하나로 가족이 각자 휴대폰에서. 쓰는 분은 가입 없이 말이나 글로 남겨요.", href: "/gift/how/" },
   { key: "circle", group: "together", state: "now", title: "모임", line: "함께 탭에서 모임을 만들고 단톡방에 초대해요. 이번 주 한 장면을 나누고, 모임의 이야기 선물로 엮어요.", href: "/gift/together/" },
 ];
-export const GROUPS: Record<Feature["group"], string> = { self: "나에게 남기기", give: "소중한 분에게 건네기", together: "함께" };
+export const GROUPS: Record<Feature["group"], string> = { self: "나에게 쓰기", give: "너에게 쓰기", together: "함께 쓰기" };
+/** 세 가지 쓰기(11-30 범님: 나에게 · 너에게 · 함께 쓰기로 하면 모든 여정이 직관적으로) — 사이트의 뼈대 */
+export const WAYS = [
+  { key: "self", title: "나에게 쓰기", line: "하루 한 장면을 내 말 그대로. 간직하고, 아침에 다시 만나요.", href: "/record/" },
+  { key: "give", title: "너에게 쓰기", line: "소중한 한 사람에게 한 문장 · 카드 · 이야기로 건네요.", href: "/gift/" },
+  { key: "together", title: "함께 쓰기", line: "가족 · 동료 · 모임이 링크 하나로 한 장면씩 모아요.", href: "/gift/how/" },
+] as const;
 
 /** 가격 — 랜딩에 두지 않는다(11-30 범님: "우선은 기록하고 선물을 건네게 — 구매하게 하는 것이 아니다" · 11-16: 월 요금은 랜딩에 두지 않음). 지금은 모두 무료 */
 export const TRIAL_LINE = "누구나 무료로 써 보는 시범 운영 중이에요."; // 화면 표기 하나(11-30 범님 · 앱 첫 화면 '시범 운영 중이에요'와 같은 말 · 안에서는 '오픈 베타')
