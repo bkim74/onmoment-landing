@@ -10,7 +10,7 @@ const SITE_URL = "https://onmoment.kr";
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
-  const staticPaths = ["", "/record", "/story", "/journal", "/principles", "/notice", "/privacy", "/terms"];
+  const staticPaths = ["", "/gift", "/gift/how", "/gift/parents", "/gift/couple", "/gift/retire", "/gift/beginnings", "/gift/together", "/gift/remember", "/gift/self", "/gift/teen", "/record", "/story", "/journal", "/principles", "/notice", "/privacy", "/terms"];
   const staticEntries: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${SITE_URL}${path}/`,
     lastModified: now,

@@ -5,6 +5,7 @@ import NoticeList from "./NoticeList";
 import "../notice.css";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/notice/" },
   title: "공지 — 온순간",
   description: "온순간의 이벤트와 새 소식을 모아 두는 곳이에요.",
   openGraph: { title: "공지 — 온순간", description: "온순간의 이벤트와 새 소식을 모아 두는 곳이에요.", images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "온순간" }] },

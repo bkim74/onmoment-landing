@@ -26,6 +26,7 @@ export const GROUPS: Record<Feature["group"], string> = { self: "나에게 남�
 export const TRIAL_LINE = "누구나 무료로 써 보는 시범 운영 중이에요."; // 화면 표기 하나(11-30 범님 · 앱 첫 화면 '시범 운영 중이에요'와 같은 말 · 안에서는 '오픈 베타')
 export const CONTINUE_LINE = "남긴 기록은 정식 서비스로 그대로 이어져요."; // 11-30 범님 확정
 export const FREE_LINE = `${TRIAL_LINE} ${CONTINUE_LINE}`;
+export const PRODUCT_NOTE = "화면 속 책과 카드는 예시예요. 더 알찬 선물 상품으로 곧 찾아뵐게요."; // 11-30 범님: 상품은 예시일 뿐 · 더 경쟁력 있는 상품으로 곧
 
 /** 자주 묻는 것 — 홈의 확정 답(11-16)을 그대로 · 긍정문으로 */
 export const FAQ: { q: string; a: string }[] = [

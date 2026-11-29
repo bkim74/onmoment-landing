@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/principles/" },
   title: "기록을 대하는 방식 · 온순간",
   description: "온순간이 사용자의 기록을 바라보는 방식에 대한 데이터 철학입니다.",
   robots: { index: true, follow: true },

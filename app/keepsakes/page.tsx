@@ -6,6 +6,7 @@ import "../keepsakes.css";
 const APP = process.env.NEXT_PUBLIC_APP_ORIGIN ?? "https://app.onmoment.kr";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/keepsakes/" },
   title: "두 시선의 책 — 당신을 알아보는 책 · 나를 당신에게 전하는 책 | 온순간",
   description: "나에게도, 소중한 당신에게도. 같은 기록을 ‘당신을 알아보는 책’과 ‘나를 당신에게 전하는 책’, 두 시선으로 엮어요. 카드와 전자책까지 골라보세요.",
 };
