@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ journey: 
   return {
     title: m.title,
     description: m.description,
-    robots: { index: false, follow: false },
+    alternates: { canonical: `/gift/${journey}/` },
     openGraph: { title: m.title, description: m.description, images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "온순간" }] },
   };
 }

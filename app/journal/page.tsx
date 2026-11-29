@@ -14,6 +14,7 @@ import JournalDepthReveal from "@/components/JournalDepthReveal";
 const APP = "https://app.onmoment.kr";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/journal/" },
   title: "온순간 저널",
   description: "한 줄을 대하는 마음을 천천히 적어두는 곳",
   robots: { index: true, follow: true },

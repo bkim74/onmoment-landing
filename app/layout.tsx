@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "온순간 — 오늘을 담아, 나에게 선물하세요.",
   description:
     "사진은 수만 장인데, 그날의 마음은 한 줄도 없습니다. 하루 한 줄이면, 그 마음이 내 책이 됩니다.",
-  alternates: { canonical: SITE_URL },
+  // 대표 주소는 페이지마다(11-30: 레이아웃에 두면 모든 페이지가 홈을 대표로 가리켜 검색에서 사라졌다)
   openGraph: {
     type: "website",
     url: SITE_URL,

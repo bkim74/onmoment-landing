@@ -30,6 +30,7 @@ export async function generateMetadata({
     title: `${article.title} | 온순간 저널`,
     description: article.subtitle,
     robots: { index: true, follow: true },
+    alternates: { canonical: `/journal/${slug}/` },
   };
 }
 

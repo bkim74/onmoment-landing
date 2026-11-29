@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terms/" },
   title: "이용약관 · 온순간",
   description: "온순간 서비스 이용약관입니다.",
   robots: { index: false, follow: false },
