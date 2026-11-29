@@ -26,7 +26,7 @@ header.omx-head .omx-map{display:flex;align-items:center;gap:22px;flex:1;justify
 .omx-head a:focus-visible,.omx-sum a:focus-visible,.omx-foot a:focus-visible{outline:3px solid #9c6c27;outline-offset:3px;border-radius:4px}
 @media (max-width:860px){
   .omx-head-row{flex-wrap:wrap;gap:0 12px;min-height:0;padding-top:10px}
-  .omx-brand{order:1;font-size:21px;min-height:40px}
+  .omx-head .omx-brand{order:1;font-size:21px;min-height:40px}
   .omx-end{order:2;margin-left:auto;gap:12px}
   .omx-records{display:none}
   .omx-cta{min-height:38px;padding:0 15px;font-size:14px}
