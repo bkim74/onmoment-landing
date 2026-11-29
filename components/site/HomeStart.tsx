@@ -14,6 +14,7 @@ export default function HomeStart() {
   return (
     <section className="omx-start omx-start-v2" aria-labelledby="omx-start-h">
       <div className="omx-start-why">
+        <p className="omx-eyebrow omx-start-brand">온순간, 가장 나답게.</p>
         <h1 id="omx-start-h">오늘의 한 줄이<br />소중한 분에게 건네는<br />이야기가 돼요.</h1>
         <p>흩어지는 하루를 내 말 그대로 남기고,<br />원할 때 골라 선물해요.</p>
         <ul className="omx-doors" aria-label="온순간에서 쓰는 세 가지">
@@ -29,7 +30,9 @@ export default function HomeStart() {
       </div>
       <figure className="omx-start-fig">
         <img src="/assets/books-hero.webp" alt="'소중한 나에게'와 '소중한 당신에게'라고 적힌 두 권의 책, 그 곁의 바다 사진들" width={560} height={700} fetchPriority="high" />
-        <figcaption>한 장면에서 자라는 두 권 · 나에게, 당신에게</figcaption>
+        {/* 처음 랜딩의 그림 위 글(범님 11-30: 없애지 말고 살리자) */}
+        <div className="omx-start-note"><p>너를 이야기하다 나를 알게 되고,<br />네 이야기를 읽다가 나를 만난다.</p><span>찬연한 너와 나의 이야기.</span></div>
+        <figcaption>제작 방향 이미지 · 책은 예시예요</figcaption>
       </figure>
     </section>
   );

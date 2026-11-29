@@ -20,6 +20,7 @@ export function HomeClose({ image = false }: { image?: boolean }) {
       <div className="omx-close-row">
         {image && <figure className="omx-close-fig"><img src="/assets/journey-unsure.webp" alt="아침 햇살 드는 창가, 바다가 보이는 탁자 위에 펼쳐 둔 빈 노트와 물 한 잔" loading="lazy" width={1536} height={1024} /></figure>}
         <div className="omx-close-card">
+          {image && <p className="omx-eyebrow">찬연한 너와 나의 이야기.</p>}
           <h2 id="omx-close-h">오늘 떠오른{" "}<br />한 장면이면,{" "}<br />충분해요.</h2>
           <a className="omx-btn big" href={START("home-close")} data-app-link>바로 시작하기 <span aria-hidden="true">↗</span></a>
           <p className="omx-sec-note">{FREE_LINE}</p>
