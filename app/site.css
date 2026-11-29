@@ -466,3 +466,4 @@ img[src*="journey-self3"]{object-position:30% 50%}
 .omx-close.has-image .omx-close-card .omx-btn.big{margin:26px 0 0;max-width:340px}
 .omx-close.has-image .omx-close-card .omx-sec-note{margin-top:12px;text-align:left;max-width:340px}
 @media (max-width:860px){.omx-close.has-image .omx-close-row{grid-template-columns:1fr;gap:26px;text-align:center}.omx-close.has-image .omx-close-card .omx-btn.big{margin:22px auto 0;max-width:none}.omx-close.has-image .omx-close-card .omx-sec-note{text-align:center;max-width:none}.omx-close.has-image .omx-close-card h2 br:first-child{display:none}}
+.omx-close.has-image .omx-close-card .omx-btn.big{display:flex}

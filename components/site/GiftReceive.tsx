@@ -3,7 +3,6 @@
 // 그림 자리 RCV 는 새 그림(gift-receive · receive-together · receive-keep)이 오면 이 표만 바꾼다.
 import { useState } from "react";
 import { HomeClose } from "./HomeFaq";
-import { START } from "@/lib/landing/siteMap";
 
 const RCV = {
   stay: { src: "/assets/gift-receive.webp", alt: "저녁 거실 소파에서 휴대폰으로 받은 이야기를 읽으며 입가에 손을 대고 미소 짓는 어머니" },
@@ -70,9 +69,9 @@ export default function GiftReceive() {
         <h2 id="omx-rcv-r">받는 기쁨은, 짐작보다 커요</h2>
         <p className="omx-two-research">마음을 전하는 사람은 받는 사람의 기쁨을 실제보다 작게 짐작하곤 해요.<span>Kumar &amp; Epley, 2018, Psychological Science</span></p>
         <div className="omx-chips-row"><a className="omx-chipbtn" href="/gift/">누구에게 건넬까요? →</a><a className="omx-chipbtn" href="/gift/how/">함께 쓰는 법 →</a><a className="omx-chipbtn" href="/gift/forms/">선물의 모습 →</a></div>
-        <a className="omx-btn big" href={START("receive")} data-app-link>오늘 한 장면으로 시작하기 <span aria-hidden="true">↗</span></a>
       </section>
-      <HomeClose />
+      {/* 간직 다음은 떠남 — 다시 오늘의 빈 쪽으로(11-30 범님: 첫 페이지 마무리 그림을 여기에도) */}
+      <HomeClose image />
     </main>
   );
 }
