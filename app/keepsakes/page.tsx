@@ -25,7 +25,7 @@ export default function KeepsakesPage() {
           </ul>
           <p>아래는 앞으로의 구성을 가상 기록으로 미리 고르는 화면이에요. 고른 내용은 저장되지 않아요.</p>
           <a href={`${APP}/?src=keepsakes`} data-app-link data-story-link target="_blank" rel="noopener noreferrer">앱에서 시작하기 ↗</a>
-          <span> · 지금은 누구나 무료로 시작할 수 있어요.</span>
+          <span> · 누구나 무료로 써 보는 시범 운영 중이에요. 남긴 기록은 정식 서비스로 그대로 이어져요.</span>
         </section>
         <div dangerouslySetInnerHTML={{ __html: keepsakesHtml(APP) }} />
       </main>

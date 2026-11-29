@@ -19,14 +19,6 @@ export const TOP_MAP: MapLink[] = [
   { href: "/notice/", label: "공지", match: ["/notice/"] },
 ];
 
-/** 홈 요약 — 머리 바로 아래, 할 수 있는 것을 한눈에(고르기 쉽게 넷) */
-export const SUMMARY: { href: string; title: string; line: string }[] = [
-  { href: "#journeys", title: "이야기 선물", line: "함께한 날들을 모아 소중한 분에게 한 권으로" },
-  { href: "#how", title: "함께 쓰는 법", line: "준비하는 분이 열고, 가족은 각자 휴대폰으로" },
-  { href: "#packages", title: "가격 · 패키지", line: "무료로 한 장부터, 더 담고 싶을 때 한 권으로" },
-  { href: "#my-story", title: "나에게 남기는 기록", line: "하루 한 장, 오늘의 마음을 내 말로" },
-];
-
 /** 아래 지도 — 전체 페이지를 묶음으로 */
 /** 여정 → 받는 분 낱말(아래 지도 칩) — MAIN_JOURNEYS 의 who 를 짧게 */
 const TO: Record<string, string> = { parents: "부모님", couple: "배우자 · 연인", retire: "동료 · 친구", beginnings: "우리 아이", together: "우리 모임", remember: "함께 기억", self: "나에게" };
