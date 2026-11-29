@@ -14,13 +14,6 @@ export default function PrivacyPage() {
   return (
     <div className="min-h-screen bg-paper-cream text-coffee-deep">
 
-      {/* Nav */}
-      <nav className="mx-auto flex max-w-2xl items-center justify-between px-6 py-8">
-        <Link href="/" className="eyebrow hover:opacity-80 transition-opacity">
-          온순간 · Soul Oasis
-        </Link>
-        <span className="text-[11px] text-wood-natural/50">개인정보 처리방침</span>
-      </nav>
 
       <main className="mx-auto max-w-2xl px-6 pb-24">
 
@@ -375,25 +368,6 @@ export default function PrivacyPage() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-curtain-soft py-10">
-        <div className="mx-auto max-w-2xl px-6">
-          <div className="flex items-center justify-between">
-            <p className="eyebrow">온순간 · Soul Oasis</p>
-            <p className="text-[10px] text-wood-natural/30">
-              ⓒ {new Date().getFullYear()} 온순간
-            </p>
-          </div>
-          <div className="mt-4 flex gap-4 text-[11px] text-wood-natural/40">
-            <Link href="/privacy" className="hover:text-wood-natural transition-colors">
-              개인정보 처리방침
-            </Link>
-            <span>·</span>
-            <Link href="/terms" className="hover:text-wood-natural transition-colors">
-              이용약관
-            </Link>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }

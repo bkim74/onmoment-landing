@@ -14,7 +14,6 @@ export default function KeepsakesPage() {
   return (
     <div className="keepsakes-page">
       <main>
-        <a className="home" href="/#gifts">← 온순간 랜딩으로</a>
         <p id="keepsakes-context" hidden />
         <section className="reality" aria-label="지금 앱에서 되는 일">
           <h2>실제로 지금 되는 일과, 준비 중인 일</h2>

@@ -1,3 +1,4 @@
+import { stripChrome } from "@/lib/landing/chrome";
 import type { Metadata } from "next";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -25,5 +26,5 @@ export default async function TeenPage() {
   const source = await readFile(join(process.cwd(), "lib/landing/teenPortrait.html"), "utf8");
   const markup = source.replaceAll("__TP_PRIVATE__", startLink("self", "everyday"))
     .replaceAll("__TP_GIFT__", startLink("beginnings", "adolescence"));
-  return <div dangerouslySetInnerHTML={{ __html: markup }} />;
+  return <div dangerouslySetInnerHTML={{ __html: stripChrome(markup) }} />;
 }

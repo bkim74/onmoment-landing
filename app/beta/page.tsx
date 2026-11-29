@@ -11,13 +11,6 @@ export const metadata: Metadata = {
 export default function BetaPage() {
   return (
     <div className="min-h-screen bg-paper-cream text-coffee-deep">
-      {/* Nav */}
-      <nav className="mx-auto flex max-w-2xl items-center justify-between px-6 py-8">
-        <Link href="/" className="eyebrow hover:opacity-80 transition-opacity">
-          온순간 · Soul Oasis
-        </Link>
-        <span className="text-[11px] text-wood-natural/50">베타</span>
-      </nav>
 
       <main className="mx-auto max-w-2xl px-6 pb-24">
         <section className="py-24 text-center">

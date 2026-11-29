@@ -1,0 +1,74 @@
+/* 페이지마다 쓰는 옛 스타일(v4.css 의 header · nav · footer 태그 규칙 등)이 지도에 새지 않게 — 태그+클래스로 되돌린다 */
+header.omx-head{display:block;max-width:none;width:auto;margin:0;min-height:0;gap:0;justify-content:initial}
+header.omx-head nav.omx-map,nav.omx-sum,footer.omx-foot nav.omx-foot-map{width:auto;max-width:none;margin:0}
+.omx-head nav.omx-head .omx-map a{display:inline-flex}
+nav.omx-sum{display:block;gap:0;font-size:inherit}
+footer.omx-foot{display:block;grid-template-columns:none;max-width:none;width:auto;margin:0;padding:0;gap:0;font-size:inherit;align-items:initial}
+footer.omx-foot p{font-size:inherit}
+footer.omx-foot nav.omx-foot-map{display:grid}
+footer.omx-foot .omx-foot-map>div{font-size:inherit;line-height:inherit}
+/* 온순간 지도(위 · 요약 · 아래) — 모든 페이지 공통. 페이지마다 다른 스타일(gift-v5 · v4 · launch …)과 섞이지 않게 omx- 로만.
+   색 · 글꼴은 이야기 선물 v5 와 같은 값(종이 #f5ede0 · 와인 #793c36 · 먹 #3d2817 · 옅은 #75644f). */
+.omx-head{position:sticky;top:0;z-index:60;padding-top:env(safe-area-inset-top,0px);background:color-mix(in srgb,#f5ede0 86%,transparent);-webkit-backdrop-filter:saturate(1.3) blur(14px);backdrop-filter:saturate(1.3) blur(14px);border-bottom:1px solid rgba(138,110,74,.18);font-family:"Noto Sans KR",system-ui,sans-serif;color:#3d2817}
+.omx-head-row{display:flex;align-items:center;gap:28px;max-width:1160px;min-height:68px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px))}
+.omx-brand{display:inline-flex;align-items:center;gap:8px;flex:none;color:#3d2817;text-decoration:none;font:22px/1 "Noto Serif KR",serif;letter-spacing:-.02em;white-space:nowrap}
+.omx-mark{display:inline-block;width:1.05em;height:1.05em;background:currentColor;-webkit-mask:url(/mark.png) center/contain no-repeat;mask:url(/mark.png) center/contain no-repeat}
+header.omx-head .omx-map{display:flex;align-items:center;gap:22px;flex:1;justify-content:center;overflow-x:auto;scrollbar-width:none;font-size:15px}
+.omx-map::-webkit-scrollbar{display:none}
+.omx-head .omx-map a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 2px;white-space:nowrap;color:#75644f;text-decoration:none;transition:color .2s}
+.omx-head .omx-map a:hover{color:#793c36}
+.omx-head .omx-map a.on{color:#3d2817;font-weight:500}
+.omx-head .omx-map a.on::after{content:"";position:absolute;left:2px;right:2px;bottom:6px;height:2px;border-radius:2px;background:#793c36}
+.omx-end{display:flex;align-items:center;gap:16px;flex:none;font-size:15px}
+.omx-records{display:inline-flex;align-items:center;min-height:44px;color:#75644f;text-decoration:none}
+.omx-cta{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 18px;border-radius:999px;background:#793c36;color:#fffaf1;text-decoration:none;white-space:nowrap}
+.omx-cta:hover{background:#63312c}
+.omx-head a:focus-visible,.omx-sum a:focus-visible,.omx-foot a:focus-visible{outline:3px solid #9c6c27;outline-offset:3px;border-radius:4px}
+@media (max-width:860px){
+  .omx-head-row{flex-wrap:wrap;gap:0 12px;min-height:0;padding-top:10px}
+  .omx-head .omx-brand{order:1;font-size:21px;min-height:40px}
+  .omx-end{order:2;margin-left:auto;gap:12px}
+  .omx-records{display:none}
+  .omx-cta{min-height:38px;padding:0 15px;font-size:14px}
+  header.omx-head .omx-map{order:3;flex-basis:100%;justify-content:flex-start;gap:20px;font-size:15px;margin:2px -2px 0;padding-right:24px;mask-image:linear-gradient(90deg,#000 86%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent)}
+}
+
+/* 홈 요약 — 머리 바로 아래 넷 */
+.omx-sum{background:#f5ede0;border-bottom:1px solid rgba(138,110,74,.14);font-family:"Noto Sans KR",system-ui,sans-serif}
+.omx-sum ul{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:1160px;margin:0 auto;padding:18px 24px;list-style:none}
+.omx-sum a{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;border-radius:10px;background:#fffaf1;box-shadow:0 1px 0 rgba(61,40,23,.06),0 6px 18px rgba(61,40,23,.05);color:#3d2817;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.omx-sum a:hover{transform:translateY(-1px);box-shadow:0 1px 0 rgba(61,40,23,.06),0 10px 24px rgba(61,40,23,.08)}
+.omx-sum strong{font:500 17px/1.4 "Noto Serif KR",serif;letter-spacing:-.02em}
+.omx-sum strong::after{content:" →";color:#793c36;font-family:"Noto Sans KR",sans-serif;font-size:14px}
+.omx-sum span{font-size:14px;line-height:1.55;color:#6b5a46;word-break:keep-all}
+@media (max-width:860px){.omx-sum ul{grid-template-columns:1fr 1fr;gap:10px;padding:14px 16px}.omx-sum a{padding:12px 13px}.omx-sum strong{font-size:16px}.omx-sum span{font-size:13px}}
+
+/* 아래 지도 */
+.omx-foot{background:#ece2d2;border-top:1px solid rgba(138,110,74,.18);color:#3d2817;font-family:"Noto Sans KR",system-ui,sans-serif}
+.omx-foot-in{max-width:1160px;margin:0 auto;padding:44px 24px calc(36px + env(safe-area-inset-bottom,0px))}
+.omx-foot-brand{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+footer.omx-foot .omx-foot-brand p{margin:0;color:#6b5a46;font:16px "Noto Serif KR",serif}
+footer.omx-foot .omx-foot-map{grid-template-columns:1.4fr 1fr 1fr .8fr;gap:28px}
+.omx-foot-title{margin:0 0 10px;font-size:13px;letter-spacing:.08em;color:#793c36}
+.omx-foot ul{margin:0;padding:0;list-style:none}
+.omx-foot li a{display:inline-flex;align-items:center;min-height:36px;color:#3d2817;text-decoration:none;font-size:15px}
+.omx-foot li a:hover{color:#793c36;text-decoration:underline;text-underline-offset:4px}
+footer.omx-foot .omx-fine{margin:28px 0 0;padding-top:18px;border-top:1px solid rgba(138,110,74,.18);font-size:13px;line-height:1.7;color:#6b5a46;word-break:keep-all}
+@media (max-width:860px){footer.omx-foot .omx-foot-map{grid-template-columns:1fr 1fr;gap:22px 16px}.omx-foot-in{padding:36px 20px calc(28px + env(safe-area-inset-bottom,0px))}}
+@media (prefers-reduced-motion:reduce){.omx-map a,.omx-sum a{transition:none}}
+.omx-skip{position:fixed;top:-90px;left:10px;z-index:70;padding:12px 16px;background:#793c36;color:#fff;border-radius:6px}.omx-skip:focus{top:10px}
+/* 홈 첫 화면 단추 — 휴대폰에서 세 단추가 한 줄에 끼어 글자가 세로로 쪼개지던 것(11-29) */
+@media (max-width:650px){[data-one-main] .hero .cta-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}[data-one-main] .hero .cta-row .button{min-width:0;padding-inline:14px;gap:8px}[data-one-main] .hero .cta-row .button.primary{grid-column:1/-1}}
+.omx-short{display:none}
+@media (max-width:860px){
+  header.omx-head .omx-head-row{padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+  header.omx-head .omx-map{justify-content:space-between;gap:4px;padding-right:0;mask-image:none;-webkit-mask-image:none}
+  .omx-head .omx-map a.has-short .omx-long{display:none}
+  .omx-head .omx-map a.has-short .omx-short{display:inline}
+  .omx-head .omx-map a{font-size:15px}
+}
+footer.omx-foot .omx-foot-map{align-items:start}
+footer.omx-foot li a,footer.omx-foot .omx-foot-brand a{text-decoration:none}
+footer.omx-foot .omx-foot-title{margin:0 0 10px;font-size:13px;color:#793c36}
+footer.omx-foot .omx-foot-brand{flex-direction:row;justify-content:flex-start}
+@media (max-width:860px){footer.omx-foot .omx-foot-brand{flex-direction:column;align-items:flex-start;gap:6px}}

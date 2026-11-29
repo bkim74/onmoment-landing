@@ -77,18 +77,6 @@ export default async function ArticlePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
 
-      {/* ── Brand nav ── */}
-      <header className="mx-auto flex max-w-2xl items-center justify-between px-6 py-7">
-        <Link href="/" className="eyebrow transition-opacity hover:opacity-80">
-          온순간 · Soul Oasis
-        </Link>
-        <a
-          href={`${APP}/today`}
-          className="rounded-full border border-wood-natural/25 px-4 py-1.5 text-[11px] uppercase tracking-[0.18em] text-wood-natural/70 transition-colors hover:border-coffee-deep/40 hover:text-coffee-deep"
-        >
-          앱 열기
-        </a>
-      </header>
 
       <main className="mx-auto max-w-2xl px-6 pb-24 pt-6">
 
@@ -303,27 +291,6 @@ export default async function ArticlePage({
       </main>
 
       {/* ── Footer ── */}
-      <footer className="border-t border-curtain-soft py-10">
-        <div className="mx-auto max-w-2xl px-6">
-          <div className="flex items-center justify-between">
-            <Link href="/" className="eyebrow transition-opacity hover:opacity-80">
-              온순간 · Soul Oasis
-            </Link>
-            <p className="text-[10px] text-wood-natural/30">
-              ⓒ {new Date().getFullYear()} 온순간
-            </p>
-          </div>
-          <div className="mt-3 flex gap-4 text-[11px] text-wood-natural/40">
-            <Link href="/privacy" className="transition-colors hover:text-wood-natural">
-              개인정보 처리방침
-            </Link>
-            <span>·</span>
-            <Link href="/terms" className="transition-colors hover:text-wood-natural">
-              이용약관
-            </Link>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
