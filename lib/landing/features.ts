@@ -52,7 +52,7 @@ import { MAIN_JOURNEYS, SELF_SIDE } from "./oneMain";
 export type JourneyView = { key: string; name: string; moments: string; episode: string; who: string; image: string; alt: string; line: string; journeyKey: string };
 const TEEN: JourneyView = { key: "teen", journeyKey: "beginnings", name: "사춘기 아이와 함께", moments: "사춘기 · 말이 줄어든 요즘", episode: "편의점 앞, 집으로 가는 길", who: "부모 → 자녀", image: "/teen-portrait/ice.webp", alt: "서로 다른 맛 아이스크림을 든 부모와 아이", line: "아이도 자라는 중. 나도 자라는 중." };
 export const JOURNEY_VIEWS: JourneyView[] = [
-  ...MAIN_JOURNEYS.map((j) => ({ key: j.key, journeyKey: j.key, name: j.name, moments: j.moments, episode: j.episode.replace(/^[“"]|[”"]$/g, ""), who: j.who, image: `/assets/${j.image}`, alt: j.alt, line: SELF_SIDE.find((s) => s.key === j.key)?.line ?? j.name })),
+  ...MAIN_JOURNEYS.map((j) => ({ key: j.key, journeyKey: j.key, name: j.name, moments: j.moments, episode: j.episode.replace(/^[“"]|[”"]$/g, ""), who: j.who, image: j.image.startsWith("/") ? j.image : `/assets/${j.image}`, alt: j.alt, line: SELF_SIDE.find((s) => s.key === j.key)?.line ?? j.name })),
   TEEN,
 ];
 /** 함께 쓰는 법 — 세 사람의 자리(사실표: 준비하는 분만 로그인 · 쓰는 분 · 받는 분은 가입 없이 링크로) */

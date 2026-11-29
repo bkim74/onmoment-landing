@@ -403,3 +403,7 @@ body{background:#f5ede0}
 .omx-fp-grow .echo .omx-fp-sheet{font-size:13px;color:#793c36}
 .omx-fp-grow .page .omx-fp-sheet{align-content:start;padding-top:16px;background:repeating-linear-gradient(#fff8ed 0 22px,#efe4d3 22px 23px)}
 .omx-fp-grow .story .omx-fp-sheet{font-size:16px;color:#793c36}
+.omx-one-path{grid-template-columns:repeat(8,minmax(0,1fr))}
+@media (max-width:860px){.omx-one-path{grid-template-columns:1fr}}
+.omx-nextdoor{display:inline-flex;align-items:center;gap:6px;min-height:48px;margin:0 0 18px;padding:0 18px;border-radius:999px;background:#fffaf1;box-shadow:0 0 0 1.5px #e2c3bd inset;color:#793c36;font-size:16px;text-decoration:none}
+.omx-jhero-txt .omx-quiet{display:flex;width:fit-content}

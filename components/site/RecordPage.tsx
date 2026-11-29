@@ -19,6 +19,7 @@ export default function RecordPage() {
           <p className="omx-lead">낮에 담고, 밤에 한 편으로 간직하고, 아침에 어제의 한 줄을 다시 만나요. 쌓인 장면은 언제든 골라 건넬 수 있어요.</p>
           <a className="omx-btn big" href={START("record")} data-app-link>오늘 한 줄 남기기 <span aria-hidden="true">↗</span></a>
           <a className="omx-quiet" href="/keepsakes/">간직하는 한 장 보기 →</a>
+          <a className="omx-quiet" href="/gift/self/">생일 · 한 해 마무리에 나에게 건네는 이야기 →</a>
         </div>
         <figure className="omx-jhero-fig"><img src="/assets/journey-unsure.webp" alt="아침 창가의 물 한 잔과 펼친 노트" width={760} height={560} /><figcaption>오늘의 한 줄이 남는 자리</figcaption></figure>
       </section>

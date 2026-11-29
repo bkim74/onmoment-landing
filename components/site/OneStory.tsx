@@ -1,11 +1,13 @@
 // 하나의 이야기(예전 홈 #one-story 개념 · 11-30 범님: 좋은 개념은 지금 톤으로) — 한 사람의 삶이 하나의 계정에 이어지는 길.
+// 11-30 범님 '여정과 겹치는 곳 · 빠지는 곳': 여정 여덟에 한 걸음씩 — 같은 페이지로 가는 두 걸음 없음 · 빠진 여정 없음(두 사람 · 우리 모임 더함)
 const STEPS = [
-  { label: "기다림", sub: "우리 아이 이야기", href: "/gift/beginnings/" },
-  { label: "첫돌", sub: "우리 아이 이야기", href: "/gift/beginnings/" },
+  { label: "기다림 · 첫돌", sub: "우리 아이 이야기", href: "/gift/beginnings/" },
   { label: "사춘기", sub: "사춘기 아이와 함께", href: "/gift/teen/" },
+  { label: "두 사람의 날", sub: "결혼기념일 · 생일", href: "/gift/couple/" },
   { label: "부모님 칠순", sub: "부모님 이야기", href: "/gift/parents/" },
   { label: "함께한 시간", sub: "은퇴 · 송별", href: "/gift/retire/" },
-  { label: "함께 기억하는 이야기", sub: "기일 · 가족의 기억", href: "/gift/remember/" },
+  { label: "우리 모임", sub: "모임 · 여행", href: "/gift/together/" },
+  { label: "함께 기억", sub: "기일 · 가족의 기억", href: "/gift/remember/" },
   { label: "오늘의 나", sub: "나의 이야기", href: "/gift/self/" },
 ];
 const NOTES = ["어느 여정으로 시작해도 내 기록 한 곳에 쌓여요.", "같은 사람의 카드는 그 사람의 이야기로 모여요.", "간직한 장면은 카드에서 이야기 초상으로, 책으로 자라요.", "나에게 남기는 말은 늘 나에게만 남아요."];
