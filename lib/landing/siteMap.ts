@@ -19,14 +19,6 @@ export const TOP_MAP: MapLink[] = [
   { href: "/notice/", label: "공지", match: ["/notice/"] },
 ];
 
-/** 홈 요약 — 머리 바로 아래, 할 수 있는 것을 한눈에(고르기 쉽게 넷) */
-export const SUMMARY: { href: string; title: string; line: string }[] = [
-  { href: "#journeys", title: "이야기 선물", line: "함께한 날들을 모아 소중한 분에게 한 권으로" },
-  { href: "#how", title: "함께 쓰는 법", line: "준비하는 분이 열고, 가족은 각자 휴대폰으로" },
-  { href: "#packages", title: "가격 · 패키지", line: "무료로 한 장부터, 더 담고 싶을 때 한 권으로" },
-  { href: "#my-story", title: "나에게 남기는 기록", line: "하루 한 장, 오늘의 마음을 내 말로" },
-];
-
 /** 아래 지도 — 전체 페이지를 묶음으로 */
 /** 여정 → 받는 분 낱말(아래 지도 칩) — MAIN_JOURNEYS 의 who 를 짧게 */
 const TO: Record<string, string> = { parents: "부모님", couple: "배우자 · 연인", retire: "동료 · 친구", beginnings: "우리 아이", together: "우리 모임", remember: "함께 기억", self: "나에게" };
@@ -52,7 +44,6 @@ export const FOOT_MAP: { title: string; lead?: string; chips?: MapLink[]; links:
     links: [
       { href: "/story/", label: "온순간의 이야기" },
       { href: "/principles/", label: "기록을 대하는 방식" },
-      { href: "/value/", label: "온순간 가치 동참" },
       { href: "/journal/", label: "온순간 저널" },
       { href: "/notice/", label: "공지" },
     ],
@@ -87,7 +78,7 @@ export const ROADS = {
     { href: "/gift/how/", t: "함께 쓰기", l: "가족이 각자 휴대폰으로" },
     { href: "/gift/", t: "이야기 선물", l: "골라서 한 권으로" },
   ] },
-  meet: { href: "/#receive", t: "받는 날 · 간직", l: "건넨 이야기는 나에게도 남아요" },
+  meet: { href: "/gift/how/", t: "받는 날 · 간직", l: "건넨 이야기는 나에게도 남아요" },
   more: [
     { href: "/story/", label: "온순간 이야기" },
     { href: "/principles/", label: "기록을 대하는 방식" },
@@ -102,7 +93,7 @@ export const TOUR: { t: string; l: string; href: string; go: string }[] = [
   { t: "간직하는 한 장", l: "고른 장면이 날짜 도장과 함께 카드로", href: "/keepsakes/", go: "간직하는 한 장" },
   { t: "함께 쓰기", l: "초대하면 가족이 각자 휴대폰으로", href: "/gift/how/", go: "함께 쓰는 법" },
   { t: "이야기 선물", l: "모인 장면을 골라 소중한 분에게 한 권으로", href: "/#who", go: "누구에게 건넬까요" },
-  { t: "받는 날", l: "링크 하나로 열리고, 책은 손에 남아요", href: "/#receive", go: "받는 날 보기" },
+  { t: "받는 날", l: "링크 하나로 열리고, 건넨 이야기는 나에게도 남아요", href: "/gift/how/", go: "받는 날 보기" },
 ];
 
 /** B · 누구와의 여정 — 받는 분 별자리(여정 이름 · 때 · 예시는 MAIN_JOURNEYS 그대로) */

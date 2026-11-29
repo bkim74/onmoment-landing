@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import data from "@/lib/landing/giftV5.json";
-import GiftV5 from "../GiftV5";
+import { JourneyPage } from "@/components/site/GiftPages";
+import { JOURNEY_VIEWS } from "@/lib/landing/features";
 
 // 이야기 선물 — 일곱 여정 각각의 랜딩(시안 v5): /gift/parents/ · retire · beginnings · couple · together · self · remember
 type Meta = { title: string; description: string };
@@ -27,5 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ journey: 
 export default async function GiftJourneyPage({ params }: { params: Promise<{ journey: string }> }) {
   const { journey } = await params;
   if (!META[journey]) notFound();
-  return <GiftV5 page={journey} />;
+  const j = JOURNEY_VIEWS.find((x) => x.key === journey);
+  if (!j) notFound();
+  return <JourneyPage j={j} />;
 }

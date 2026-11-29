@@ -75,6 +75,36 @@
       "source": "/journeys/unsure/",
       "destination": "/gift/self/",
       "permanent": true
+    },
+    {
+      "source": "/journeys/teen",
+      "destination": "/gift/teen/",
+      "permanent": true
+    },
+    {
+      "source": "/journeys/teen/",
+      "destination": "/gift/teen/",
+      "permanent": true
+    },
+    {
+      "source": "/beta",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/beta/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/value",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/value/",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

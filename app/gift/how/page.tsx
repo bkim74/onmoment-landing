@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import GiftV5 from "../GiftV5";
+import { GiftHow } from "@/components/site/GiftPages";
 
 // 이야기 선물 — 역할별로 보는 '이렇게 만들어져요'(준비하는 분 · 함께 쓰는 사람 · 받는 분 · 신청과 비용). 허브 · 여정 페이지에서 들어온다.
 export const metadata: Metadata = {
@@ -14,5 +14,5 @@ export const metadata: Metadata = {
 };
 
 export default function GiftHowPage() {
-  return <GiftV5 page="how" />;
+  return <GiftHow />;
 }

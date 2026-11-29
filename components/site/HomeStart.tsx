@@ -1,5 +1,6 @@
 // D · 첫 화면(고객 피드백 11-30) — 왜 시작하는지 한 문장 · 시작하는 법은 그림 세 칸 · 결정한 분은 가장 큰 단추로 바로.
 import { START, RECORDS } from "@/lib/landing/siteMap";
+import { TRIAL_LINE, CONTINUE_LINE } from "@/lib/landing/features";
 
 const Pen = () => <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4Z" /><path d="M13.5 6.5l4 4" /></svg>;
 const Cards = () => <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="15" rx="2" /><path d="M8 3h11a2 2 0 0 1 2 2v12" /></svg>;
@@ -13,7 +14,7 @@ export default function HomeStart() {
         <p>흩어지는 하루를 내 말 그대로 남기고,<br />원할 때 골라 선물해요.</p>
         <div className="omx-start-go">
           <a className="omx-btn big" href={START("home-start")} data-app-link>바로 시작하기 <span aria-hidden="true">↗</span></a>
-          <p>한 줄부터 · 지금은 무료 시범 운영</p>
+          <p>{TRIAL_LINE}<br />{CONTINUE_LINE}</p>
         </div>
       </div>
       <div className="omx-start-how">

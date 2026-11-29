@@ -130,7 +130,7 @@ export default function CompareClient() {
       {s.step === "intro" && (
         <section className="cmp-q" data-intro>
           <h1>두 가지 첫 화면을 보고, 생각을 들려주세요.</h1>
-          <p>좋았던 점과 불편했던 점 모두 도움이 됩니다. 응답은 서비스 개선과 사업 검증 자료에 요약해 사용합니다. 응답 여부와 내용은 이벤트 선정에 영향을 주지 않습니다. 실명이나 개인 기록의 구체적인 내용은 적지 않아도 됩니다.</p>
+          <p>좋았던 점과 불편했던 점 모두 도움이 됩니다. 응답은 서비스 개선과 사업 검증 자료에 요약해 사용합니다. 실명이나 개인 기록의 구체적인 내용은 적지 않아도 됩니다.</p>
           <p className="cmp-fine">짧은 질문 몇 개와 화면 두 개를 차례로 봐요. 어떤 질문이든 건너뛸 수 있어요. 계정이 없어도 돼요.</p>
           <div className="cmp-nav"><button type="button" data-next className="cmp-primary" onClick={() => go("occasion")}>시작하기</button></div>
         </section>
