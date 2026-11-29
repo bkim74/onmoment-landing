@@ -2,6 +2,7 @@
 // 온순간 지도(위) — 모든 페이지 같은 자리 · 같은 모양. 지금 갈래는 밑줄로. 휴대폰은 두 줄(이름 · 시작하기 / 지도 옆으로 흐름).
 import { usePathname } from "next/navigation";
 import { TOP_MAP, START, RECORDS, currentOf } from "@/lib/landing/siteMap";
+import MapSheet from "./MapSheet";
 
 export default function SiteHeader() {
   const cur = currentOf(usePathname() ?? "/");
@@ -18,6 +19,7 @@ export default function SiteHeader() {
           ))}
         </nav>
         <div className="omx-end">
+          <MapSheet />
           <a className="omx-records" href={RECORDS} data-app-link>내 기록</a>
           <a className="omx-cta" href={START("site-head")} data-app-link>시작하기 <span aria-hidden="true">↗</span></a>
         </div>
