@@ -83,6 +83,7 @@ export function GiftHow() {
         <p className="omx-eyebrow">함께 쓰는 법</p>
         <h1>한 사람이 시작하고,<br />여럿이 한 장면씩.</h1>
         <p className="omx-lead">받는 분은 링크 하나로 열어요. 건넨 이야기는 나에게도 남아요.</p>
+        <figure className="omx-one-fig"><img src="/assets/together-write.webp" alt="같은 초대를 받은 세 사람이 부엌 식탁, 퇴근길 버스 창가, 책상 앞에서 각자 한 장면씩 쓰는 모습" width={1536} height={1024} fetchPriority="high" /><figcaption>같은 링크, 각자의 자리에서 한 장면씩</figcaption></figure>
       </section>
       <section className="omx-sec" aria-labelledby="omx-hr-h"><h2 id="omx-hr-h">세 사람의 자리</h2><ul className="omx-roles">{ROLES.map((r) => <li key={r.who}><strong>{r.who}</strong><span>{r.does}</span><em>{r.note}</em></li>)}</ul></section>
       <section className="omx-sec" aria-labelledby="omx-hs-h"><p className="omx-eyebrow">순서</p><h2 id="omx-hs-h">다섯 걸음</h2><Steps /></section>

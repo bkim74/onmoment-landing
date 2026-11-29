@@ -8,7 +8,7 @@ export type MainJourney = { key: string; name: string; moments: string; episode:
 export const MAIN_JOURNEYS: MainJourney[] = [
   { key: "parents", name: "부모님 이야기", moments: "환갑 · 칠순 · 팔순 · 결혼기념일", episode: "엄마, 그 전화가 참 좋았어요.", who: "자녀·손주·가족 → 부모님 한 분 또는 두 분", image: "journey-parents.webp", alt: "따뜻한 식탁에서 옛 사진을 함께 바라보는 두 세대의 손", tone: "ochre" },
   { key: "couple", name: "두 사람 이야기", moments: "결혼기념일 · 연인의 기념일 · 소중한 사람의 생일", episode: "별일 없던 그 저녁이 좋아.", who: "나 → 소중한 한 사람", image: "journey-couple.webp", alt: "햇살 드는 거실에서 나란히 앉아 책을 읽고 기록하는 두 사람", tone: "wine" },
-  { key: "retire", name: "함께한 시간 이야기", moments: "은퇴·퇴임 · 이직·전근 · 송별 · 친구의 결혼·새 출발", episode: "“밥부터 먹고 보자.”", who: "동료·친구·회원 → 함께한 분", image: "journey-retire.webp", alt: "햇살이 들어오는 창가에 놓인 책과 안경, 꽃", tone: "sage" },
+  { key: "retire", name: "함께한 시간 이야기", moments: "은퇴·퇴임 · 이직·전근 · 송별 · 친구의 결혼·새 출발", episode: "“밥부터 먹고 보자.”", who: "동료·친구·회원 → 함께한 분", image: "journey-retire2.webp", alt: "카페 탁자에서 두 동료가 선배에게 작은 책을 두 손으로 건네고, 선배가 웃으며 받는 모습", tone: "sage" },
   { key: "beginnings", name: "우리 아이 이야기", moments: "기다림 · 출산 · 첫돌 · 졸업 · 독립 · 결혼", episode: "잘 안 풀린 날에도 같이 걸었지.", who: "부모 → 자녀", image: "journey-baby.webp", alt: "부드러운 담요와 아기 신발 곁에 펼쳐 둔 기록장", tone: "rose" },
   { key: "together", name: "우리 모임 이야기", moments: "모임 · 독서모임 · 여행", episode: "그 사진에서 다 같이 웃었어요.", who: "함께한 사람들 → 서로", image: "journey-together.webp", alt: "햇살 드는 거실 탁자에 둘러앉아 사진을 함께 보고, 적고, 웃는 사람들", tone: "olive" },
   { key: "remember", name: "함께 기억하는 이야기", moments: "삶을 기억하는 모임 · 기일 · 가족의 기억 남기기", episode: "할머니의 “먹고 가”가 생각나요.", who: "가족·지인 → 유가족과 다음 세대", image: "/gift-v6/kit-remember.webp", alt: "할아버지와 함께한 장면들이 담긴 액자와 카드, 봉투", tone: "stone" },
