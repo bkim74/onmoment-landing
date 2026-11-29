@@ -13,7 +13,13 @@ export default function SiteFooter() {
           {FOOT_MAP.map((g) => (
             <div key={g.title}>
               <p className="omx-foot-title">{g.title}</p>
-              <ul>{g.links.map((l) => <li key={l.href}><a href={l.href}>{l.label}</a></li>)}</ul>
+              {g.chips && (
+                <>
+                  {g.lead && <p className="omx-foot-lead">{g.lead}</p>}
+                  <ul className="omx-chips">{g.chips.map((l) => <li key={l.href}><a href={l.href}>{l.label}</a></li>)}</ul>
+                </>
+              )}
+              <ul>{g.links.map((l) => <li key={l.href}><a href={l.href}>{l.label}{g.chips ? <span aria-hidden="true">{"\u00a0"}→</span> : null}</a></li>)}</ul>
             </div>
           ))}
         </nav>

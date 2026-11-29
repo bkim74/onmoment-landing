@@ -28,16 +28,16 @@ export const SUMMARY: { href: string; title: string; line: string }[] = [
 ];
 
 /** 아래 지도 — 전체 페이지를 묶음으로 */
-export const FOOT_MAP: { title: string; links: MapLink[] }[] = [
+/** 여정 → 받는 분 낱말(아래 지도 칩) — MAIN_JOURNEYS 의 who 를 짧게 */
+const TO: Record<string, string> = { parents: "부모님", couple: "배우자 · 연인", retire: "동료 · 친구", beginnings: "우리 아이", together: "우리 모임", remember: "함께 기억", self: "나에게" };
+
+export const FOOT_MAP: { title: string; lead?: string; chips?: MapLink[]; links: MapLink[] }[] = [
   {
+    // 11-30 범님: 10줄은 너무 많다 → 받는 분 낱말 칩 일곱 + 함께 쓰는 법. 칩 이름은 MAIN_JOURNEYS 의 받는 사람(who)에서
     title: "이야기 선물",
-    links: [
-      { href: "/gift/", label: "여정 고르기" },
-      ...MAIN_JOURNEYS.map((j) => ({ href: `/gift/${j.key}/`, label: j.name })),
-      { href: "/gift/teen/", label: "사춘기 아이와 함께" },
-      { href: "/gift/how/", label: "함께 쓰는 법" },
-      // /gift/parents/package/ · /gift/*/a|b/ 는 주소로만 공유(11-23 결정) — 지도에 걸지 않는다
-    ],
+    lead: "누구에게 건네요?",
+    chips: MAIN_JOURNEYS.map((j) => ({ href: `/gift/${j.key}/`, label: TO[j.key] ?? j.name })),
+    links: [{ href: "/gift/how/", label: "함께 쓰는 법" }],
   },
   {
     title: "나에게 남기는 기록",
