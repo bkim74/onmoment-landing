@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { MAIN_JOURNEYS, SELF_SIDE } from "@/lib/landing/oneMain";
 import { getPackages } from "@/lib/landing/packages";
-import SiteSummary from "@/components/site/SiteSummary";
+import HomeStart from "@/components/site/HomeStart";
+import WhoMap from "@/components/site/WhoMap";
+import TourPath from "@/components/site/TourPath";
 
 // 하나의 메인(2026-11-16 전달서) — 이야기 선물을 앞에, 예전 메인의 개인 기록 · 이벤트 · 권리 안내를 같은 브랜드 안에 흡수한다.
 //   순서(11-16 하나의 이야기): 선물의 모습 → 할 일 → 완성될 한 권 → 일곱 여정 → 건네는 한 쪽 · 나에게 남는 한 쪽 → 받는 날 → 지금 쓸 수 있는 것 · 가격 → 나에게도 남는 기록 → 이벤트 · FAQ → 마무리.
@@ -44,30 +46,13 @@ export default function Home() {
       <div id="stage">
         <div id="app" data-one-main>
           {/* 온순간 지도는 모든 페이지 공통(레이아웃 SiteHeader) · 홈은 머리 바로 아래 요약(11-29 고객 피드백: 고르기 쉽게 · 스크롤 줄이기) */}
-          <SiteSummary />
 
           <main id="content" className="campaign-hub one-main" tabIndex={-1}>
             {/* 1 선물의 모습 */}
-            <section className="hero wrap journey-hub">
-              <div>
-                <p className="eyebrow">내 이야기를 남기고, 원하는 만큼 선물하는 온순간</p>
-                <h1>함께한 날들을 모아,<br />소중한 분에게 건네는 <span style={{ whiteSpace: "nowrap" }}>나의 이야기.</span></h1>
-                <p className="lead om-subline">부모님 칠순도, 우리 아이 첫돌도, 오늘의 나도 — 하나의 계정에, 한 사람의 이야기로 이어집니다.</p>
-                <p className="lead">함께한 장면과 그때의 마음을 내 말로 남겨보세요.<br />그중 전하고 싶은 만큼 골라, 이야기 선물로 건네세요.</p>
-                <div className="cta-row">
-                  <a className="button primary" href="#journeys">이야기 선물 준비하기 <span>↗</span></a>
-                  <a className="button" href="#packages">선물 패키지 보기</a>
-                  <a className="button" href={RECORDS} data-app-link>내 기록</a>
-                </div>
-                <p className="fine">한 문장부터 · 내 말 그대로 · 원할 때 책으로</p>
-              </div>
-              <figure className="hero-figure">
-                <img src="/assets/books-hero.webp" width={760} height={780} alt="온순간 이야기 선물의 책 제작 방향 이미지" />
-                <div className="image-note"><p>너를 이야기하다 나를 알게 되고,<br />네 이야기를 읽다가 나를 만난다.</p><span>찬연한 너와 나의 이야기.</span></div>
-                <figcaption>제작 방향 이미지 · 실제 사양은 별도 확인</figcaption>
-              </figure>
-            </section>
-
+            {/* 첫 화면(11-30 고객 피드백 · 시안 D 범님 승인) — 왜 · 세 걸음 그림 · 바로 시작. 둘러볼 분은 누구에게(B) · 1분 둘러보기(A) · 머리의 지도(C) */}
+            <HomeStart />
+            <WhoMap />
+            <TourPath />
 
             {/* 2 각자의 자리에서 할 일 — 가장 먼저(범님 11-16: 효능감은 '내가 무엇을 하면 되는지'에서 시작한다) */}
             <section id="how" className="section wrap om-roles">
