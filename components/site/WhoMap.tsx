@@ -3,12 +3,12 @@
 import { useState } from "react";
 import { WHO } from "@/lib/landing/siteMap";
 
-export default function WhoMap() {
+export default function WhoMap({ eyebrow = true }: { eyebrow?: boolean }) {
   const [on, setOn] = useState(0);
   const cur = WHO[on];
   return (
     <section id="who" className="omx-who" aria-labelledby="omx-who-h">
-      <p className="omx-eyebrow">이야기 선물</p>
+      {eyebrow && <p className="omx-eyebrow">이야기 선물</p>}
       <h2 id="omx-who-h">누구와 걸어온 날들인가요?</h2>
       <div className="omx-star">
         <span className="omx-star-me" aria-hidden="true">나</span>

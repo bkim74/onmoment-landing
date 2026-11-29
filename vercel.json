@@ -95,6 +95,16 @@
       "source": "/beta/",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/value",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/value/",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

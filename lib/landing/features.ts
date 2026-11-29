@@ -36,3 +36,27 @@ export const FAQ: { q: string; a: string }[] = [
 
 /** 랜딩 확정 표현(원복 금지 · CLAUDE.md) — 홈 마무리 */
 export const PROMISES = ["나만의 공간으로 시작합니다", "오늘의 마음을 있는 그대로 담습니다", "오늘의 문장은 점수가 아니라 이야기로 남습니다", "무엇을 남기고 누구에게 건넬지는 내가 정합니다"];
+
+// ── 이야기 선물 여정 페이지(11-30 · 한 톤 · 사실표 기준) — 여정 이름 · 때 · 예시는 MAIN_JOURNEYS(앱 정본과 같은 말)
+import { MAIN_JOURNEYS, SELF_SIDE } from "./oneMain";
+export type JourneyView = { key: string; name: string; moments: string; episode: string; who: string; image: string; alt: string; line: string; journeyKey: string };
+const TEEN: JourneyView = { key: "teen", journeyKey: "beginnings", name: "사춘기 아이와 함께", moments: "사춘기 · 말이 줄어든 요즘", episode: "편의점 앞, 집으로 가는 길", who: "부모 → 자녀", image: "/teen-portrait/ice.webp", alt: "서로 다른 맛 아이스크림을 든 부모와 아이", line: "아이도 자라는 중. 나도 자라는 중." };
+export const JOURNEY_VIEWS: JourneyView[] = [
+  ...MAIN_JOURNEYS.map((j) => ({ key: j.key, journeyKey: j.key, name: j.name, moments: j.moments, episode: j.episode.replace(/^[“"]|[”"]$/g, ""), who: j.who, image: `/assets/${j.image}`, alt: j.alt, line: SELF_SIDE.find((s) => s.key === j.key)?.line ?? j.name })),
+  TEEN,
+];
+/** 함께 쓰는 법 — 세 사람의 자리(사실표: 준비하는 분만 로그인 · 쓰는 분 · 받는 분은 가입 없이 링크로) */
+export const ROLES = [
+  { who: "준비하는 분", does: "여정을 고르고 첫 장면을 써요. 그다음 초대 링크를 단톡방에 붙여 넣어요.", note: "준비 공간을 만들 때만 로그인해요." },
+  { who: "함께 쓰는 분", does: "링크를 열고 그분과의 한 장면을 말이나 글로 남겨요.", note: "가입 없이 바로 남겨요." },
+  { who: "받는 분", does: "완성된 이야기를 링크 하나로 열어 읽어요.", note: "가입 없이 열려요." },
+];
+export const GIFT_STEPS = [
+  { t: "여정 고르기", l: "누구에게 건넬지 정해요" },
+  { t: "첫 장면 쓰기", l: "그분과의 한 장면, 한 문장부터" },
+  { t: "함께 쓰기 초대", l: "링크 하나로 가족 · 친구가 각자 휴대폰에서" },
+  { t: "모으고 고르기", l: "준비하는 분이 정한 날까지 장면이 모여요" },
+  { t: "미리 보고 건네기", l: "한 문장 · 카드 · 디지털 책으로 — 받는 링크가 생겨요" },
+];
+/** 앱으로 — 이 여정으로 선물 준비(로그인 뒤 준비 공간) · 나에게 먼저 남기기 */
+export const giftStart = (app: string, journeyKey: string) => `${app}/start?src=journey-${journeyKey}&next=${encodeURIComponent(`/prepare?j=${journeyKey}`)}`;

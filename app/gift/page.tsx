@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import GiftV5 from "./GiftV5";
+import { GiftHub } from "@/components/site/GiftPages";
 
 // 이야기 선물 — 일곱 여정 허브(시안 v5). 운영 홈과 나란히 시험하는 숨은 페이지: 홈 · 사이트맵 · 검색에 드러내지 않는다.
 export const metadata: Metadata = {
@@ -14,5 +14,5 @@ export const metadata: Metadata = {
 };
 
 export default function GiftHubPage() {
-  return <GiftV5 page="hub" />;
+  return <GiftHub />;
 }

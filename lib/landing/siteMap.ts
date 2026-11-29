@@ -52,7 +52,6 @@ export const FOOT_MAP: { title: string; lead?: string; chips?: MapLink[]; links:
     links: [
       { href: "/story/", label: "온순간의 이야기" },
       { href: "/principles/", label: "기록을 대하는 방식" },
-      { href: "/value/", label: "온순간 가치 동참" },
       { href: "/journal/", label: "온순간 저널" },
       { href: "/notice/", label: "공지" },
     ],
