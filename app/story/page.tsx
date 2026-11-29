@@ -90,18 +90,6 @@ export default function StoryPage() {
   return (
     <div className="min-h-screen bg-paper-cream text-coffee-deep">
 
-      {/* ── Brand nav ─────────────────────────────────────────────────────── */}
-      <header className="mx-auto flex max-w-2xl items-center justify-between px-6 py-7">
-        <a href="/" className="inline-flex min-h-[44px] items-center text-[12px] text-wood-natural/70 transition-colors hover:text-coffee-deep">
-          ← 처음 화면으로
-        </a>
-        <a
-          href={START}
-          className="inline-flex min-h-[44px] items-center rounded-full border border-wood-natural/25 px-4 py-1.5 text-[12px] uppercase tracking-[0.18em] text-wood-natural/70 transition-colors duration-300 hover:border-coffee-deep/40 hover:text-coffee-deep"
-        >
-          한 문장 남기기
-        </a>
-      </header>
 
       {/* ── Sticky tab nav ─────────────────────────────────────────────────── */}
       <nav
@@ -530,29 +518,6 @@ export default function StoryPage() {
       </main>
 
       {/* ── Footer ─────────────────────────────────────────────────────────── */}
-      <footer className="border-t border-curtain-soft py-12">
-        <div className="mx-auto max-w-2xl px-6">
-          <div className="flex items-center justify-between">
-            <p className="eyebrow">온순간 · Soul Oasis</p>
-            <p className="text-[10px] text-wood-natural/30">
-              ⓒ {new Date().getFullYear()} 온순간
-            </p>
-          </div>
-          <div className="mt-4 flex flex-wrap gap-4 text-[11px] text-wood-natural/40">
-            <a href="/principles" className="transition-colors hover:text-wood-natural">
-              기록을 대하는 방식
-            </a>
-            <span>·</span>
-            <a href="/privacy" className="transition-colors hover:text-wood-natural">
-              개인정보 처리방침
-            </a>
-            <span>·</span>
-            <a href="/terms" className="transition-colors hover:text-wood-natural">
-              이용약관
-            </a>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }

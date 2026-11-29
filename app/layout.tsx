@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
+import "./site.css";
+import SiteHeader from "@/components/site/SiteHeader";
+import SiteFooter from "@/components/site/SiteFooter";
 
 const SITE_URL = "https://onmoment.kr";
 
@@ -72,7 +75,10 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <a className="omx-skip" href="#content">본문으로 바로가기</a>
+        <SiteHeader />
         {children}
+        <SiteFooter />
         <Script src="/landing/invite-link.js" strategy="afterInteractive" />
         {/* 의견 남기기(첫 사용 설문·막힌 곳) + 익명 방문·선택 측정 — 앱과 같은 위젯 한 파일 */}
         <Script src="https://app.onmoment.kr/feedback/widget.js" strategy="afterInteractive" />
