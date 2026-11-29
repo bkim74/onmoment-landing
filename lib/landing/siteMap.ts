@@ -29,7 +29,7 @@ export const FOOT_MAP: { title: string; lead?: string; chips?: MapLink[]; links:
     title: "너에게 쓰기",
     lead: "누구에게 건네요?",
     chips: MAIN_JOURNEYS.map((j) => ({ href: `/gift/${j.key}/`, label: TO[j.key] ?? j.name })),
-    links: [{ href: "/gift/", label: "이야기 선물" }],
+    links: [{ href: "/gift/", label: "이야기 선물" }, { href: "/gift/forms/", label: "선물의 모습 · 예시" }],
   },
   { title: "나에게 쓰기", links: [{ href: "/record/", label: "오늘 한 장" }, { href: "/keepsakes/", label: "간직하는 한 장" }, { href: "/first-page-kit/", label: "나의 첫 쪽" }] },
   { title: "함께 쓰기", links: [{ href: "/gift/how/", label: "함께 쓰는 법" }, { href: "/gift/together/", label: "모임" }, { href: "/gift/remember/", label: "함께 기억" }] },
@@ -69,6 +69,7 @@ export const ROADS = {
     { href: "/principles/", label: "기록을 대하는 방식" },
     { href: "/journal/", label: "저널" },
     { href: "/notice/", label: "공지" },
+    { href: "/gift/forms/", label: "선물의 모습 · 예시" },
   ] as MapLink[],
 };
 

@@ -9,6 +9,12 @@ import { FAQ, GIFT_STEPS, JOURNEY_VIEWS, PRODUCT_NOTE, ROLES, giftStart, type Jo
 type Story = { h1?: string; heart?: { h2: string; p: string }; page?: { title: string; to: string; text: string; by: string }; qh2?: string; questions?: { step: string; q: string }[]; care?: { h2: string; items: { t: string; p: string }[] }; faq?: { q: string; a: string }[] };
 const STORIES = storiesData as unknown as Record<string, Story>;
 const pre = { whiteSpace: "pre-line" as const };
+/** 겹치는 이웃 여정을 서로 잇는다(11-30) — 우리 아이 ↔ 사춘기 · 나의 이야기 ↔ 나에게 쓰기(매일 한 줄) */
+const NEXT_DOOR: Record<string, { t: string; href: string }> = {
+  beginnings: { t: "아이가 사춘기라면, 사춘기 아이와 함께", href: "/gift/teen/" },
+  teen: { t: "더 어린 날의 이야기라면, 우리 아이 이야기", href: "/gift/beginnings/" },
+  self: { t: "매일 한 줄은 나에게 쓰기에서", href: "/record/" },
+};
 
 function Steps() {
   return (
@@ -30,7 +36,7 @@ export function GiftHub() {
         <ul className="omx-jcards">{JOURNEY_VIEWS.map((j) => (
           <li key={j.key}><a href={`/gift/${j.key}/`}><img src={j.image} alt="" loading="lazy" width={480} height={360} /><span className="omx-jc-t">{j.name}</span><span className="omx-jc-m">{j.moments}</span></a></li>
         ))}</ul>
-        <p className="omx-sec-note">{PRODUCT_NOTE}</p>
+        <p className="omx-sec-note">{PRODUCT_NOTE} <a href="/gift/forms/">선물의 모습 보기 →</a></p>
       </section>
       <section className="omx-sec" aria-labelledby="omx-gs-h"><p className="omx-eyebrow">이렇게 만들어져요</p><h2 id="omx-gs-h">다섯 걸음이면 건넬 수 있어요</h2><Steps /><a className="omx-quiet" href="/gift/how/">함께 쓰는 법 자세히 →</a></section>
       <HomeClose />
@@ -54,12 +60,13 @@ export function JourneyPage({ j }: { j: JourneyView }) {
         <figure className="omx-jhero-fig"><img src={j.image} alt={j.alt} width={760} height={560} /><figcaption>“{j.episode}” · 가상 예시 장면</figcaption></figure>
       </section>
       <JourneyStory j={j} />
-      <section className="omx-sec" aria-labelledby="omx-js-h"><p className="omx-eyebrow">이렇게 만들어져요</p><h2 id="omx-js-h">한 장면부터, 다섯 걸음</h2><Steps /><p className="omx-sec-note">{PRODUCT_NOTE}</p></section>
+      <section className="omx-sec" aria-labelledby="omx-js-h"><p className="omx-eyebrow">이렇게 만들어져요</p><h2 id="omx-js-h">한 장면부터, 다섯 걸음</h2><Steps /><p className="omx-sec-note">{PRODUCT_NOTE} <a href="/gift/forms/">선물의 모습 보기 →</a></p></section>
       <section className="omx-sec" aria-labelledby="omx-jr-h">
         <h2 id="omx-jr-h">세 사람의 자리</h2>
         <ul className="omx-roles">{ROLES.map((r) => <li key={r.who}><strong>{r.who}</strong><span>{r.does}</span><em>{r.note}</em></li>)}</ul>
       </section>
       <section className="omx-sec" aria-labelledby="omx-jo-h">
+        {NEXT_DOOR[j.key] && <a className="omx-nextdoor" href={NEXT_DOOR[j.key].href}>{NEXT_DOOR[j.key].t} <span aria-hidden="true">→</span></a>}
         <h2 id="omx-jo-h">다른 여정</h2>
         <ul className="omx-chips-row">{others.map((o) => <li key={o.key}><a href={`/gift/${o.key}/`}>{o.name}</a></li>)}</ul>
       </section>

@@ -41,6 +41,7 @@ export default function TwoViews() {
         </figure>
       </div>
       <p className="omx-sec-note">내가 쓴 원문은 그대로 두고, 무엇을 보내고 무엇을 남길지는 내가 정해요. 예시는 모두 가상의 장면이에요.</p>
+      <p className="omx-two-research">마음을 전하는 사람은 받는 사람의 기쁨을 실제보다 작게 짐작하곤 해요.<span>Kumar &amp; Epley, 2018, Psychological Science</span></p>
     </section>
   );
 }
