@@ -476,3 +476,6 @@ img[src*="journey-self3"]{object-position:30% 50%}
 .omx-start-note span{display:block;margin-top:6px;font-size:13px;letter-spacing:.04em;color:#793c36}
 .omx-close.has-image .omx-close-card .omx-eyebrow{margin:0 0 10px;text-align:inherit}
 @media (max-width:860px){.omx-start-note{bottom:46px;width:min(86%,300px);padding:12px 14px}.omx-start-note p{font-size:15px}}
+/* 여정 카드 — 같은 줄은 같은 높이(설명 길이가 달라도 아랫선이 맞게 · 11-30 범님) */
+.omx-jcards li{display:flex}
+.omx-jcards a{flex:1}
