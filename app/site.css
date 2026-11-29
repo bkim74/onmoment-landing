@@ -431,3 +431,25 @@ body{background:#f5ede0}
 @media (max-width:860px){.omx-forms-now{grid-template-columns:1fr;max-width:420px}.omx-forms-kits{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .omx-forms-vis{height:228px}
 .omx-forms-phone strong{word-break:keep-all}
+
+/* ── 받는 날 · 간직(11-30 · 리추얼 하이라이트) ── */
+.omx-rcv-hero h1{margin:10px 0 0;font:400 clamp(30px,4.4vw,46px)/1.45 "Noto Serif KR",serif;word-break:keep-all}
+.omx-rcv-steps{list-style:none;margin:0 auto;padding:0 20px;max-width:1040px;display:grid;gap:56px}
+.omx-rcv-step{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.omx-rcv-step:nth-child(even) .omx-rcv-vis{order:2}
+.omx-rcv-vis{position:relative;display:grid;place-items:center;min-height:300px;border-radius:18px;overflow:hidden;background:#efe4d3}
+.omx-rcv-vis img{display:block;width:100%;height:100%;min-height:300px;object-fit:cover}
+.omx-rcv-vis .omx-env{margin:0;width:min(260px,62vw)}
+.omx-rcv-vis .omx-env.is-open{transform:scale(.9);margin:0}
+.omx-rcv-txt{text-align:left}
+.omx-rcv-no{margin:0;font-size:14px;letter-spacing:.06em;color:#793c36}
+.omx-rcv-txt h2{margin:6px 0 10px;font:400 clamp(24px,3vw,30px)/1.4 "Noto Serif KR",serif;word-break:keep-all}
+.omx-rcv-txt p:not(.omx-rcv-no){margin:0 0 14px;font-size:18px;line-height:1.8;color:#5a4a3b;word-break:keep-all}
+.omx-rcv-read{display:flex;align-items:center;gap:18px}
+.omx-forms-phone.big{width:150px;height:226px;padding:24px 16px}
+.omx-forms-phone.big strong{font-size:15px}
+.omx-rcv-aa{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#fffaf1;box-shadow:0 6px 16px rgba(61,40,23,.1);font:400 15px "Noto Serif KR",serif;color:#5a4a3b}
+.omx-rcv-aa b{font-weight:400;font-size:24px;color:#793c36}
+.omx-rcv .omx-btn.big{display:inline-flex;margin-top:22px}
+@media (max-width:860px){.omx-rcv-step{grid-template-columns:1fr;gap:16px}.omx-rcv-step:nth-child(even) .omx-rcv-vis{order:0}.omx-rcv-vis,.omx-rcv-vis img{min-height:220px}.omx-rcv-steps{gap:40px}}
+@media (prefers-reduced-motion:reduce){.omx-rcv .omx-env,.omx-rcv .omx-env *{transition:none!important}}

@@ -7,7 +7,7 @@ import { HomeClose } from "./HomeFaq";
 
 const DAYS = [
   { k: "오늘", t: "한 장면을 남겨요", l: "작고 지나가는 마음이어도 돼요. 오늘 내가 바라본 한순간이면 충분해요.", img: "/assets/journey-pilgrim.webp", alt: "햇살 드는 산책길 돌담 위에 펼쳐 둔 노트" },
-  { k: "내일", t: "그 문장이 나에게 돌아와요", l: "스쳐 지나간 하루도 다음 날엔 조금 다른 빛으로 읽혀요.", img: "/assets/journey-unsure.webp", alt: "아침 창가의 물 한 잔과 펼친 노트" },
+  { k: "내일", t: "그 문장이 나에게 돌아와요", l: "스쳐 지나간 하루도 다음 날엔 조금 다른 빛으로 읽혀요.", img: "/assets/record-morning.webp", alt: "이른 아침 커튼 사이 햇살, 침대 곁 탁자 위 접힌 쪽지와 물 한 잔, 작은 꽃" },
   { k: "시간이 지나면", t: "하루들이 하나의 이야기로 엮여요", l: "흩어진 장면이 한 쪽이 되고, 내가 몰랐던 흐름이 천천히 보여요.", img: "/assets/journey-retire.webp", alt: "창가에 놓인 책과 안경, 꽃" },
 ];
 const GROW = [
