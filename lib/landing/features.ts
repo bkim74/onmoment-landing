@@ -23,9 +23,9 @@ export const FEATURES: Feature[] = [
 export const GROUPS: Record<Feature["group"], string> = { self: "나에게 쓰기", give: "너에게 쓰기", together: "함께 쓰기" };
 /** 세 가지 쓰기(11-30 범님: 나에게 · 너에게 · 함께 쓰기로 하면 모든 여정이 직관적으로) — 사이트의 뼈대 */
 export const WAYS = [
-  { key: "self", title: "나에게 쓰기", line: "하루 한 장면을 내 말 그대로. 간직하고, 아침에 다시 만나요.", href: "/record/" },
-  { key: "give", title: "너에게 쓰기", line: "소중한 한 사람에게 한 문장 · 카드 · 이야기로 건네요.", href: "/gift/" },
-  { key: "together", title: "함께 쓰기", line: "가족 · 동료 · 모임이 링크 하나로 한 장면씩 모아요.", href: "/gift/how/" },
+  { key: "self", title: "나에게 쓰기", short: "하루 한 줄", line: "하루 한 장면을 내 말 그대로. 간직하고, 아침에 다시 만나요.", href: "/record/" },
+  { key: "give", title: "너에게 쓰기", short: "소중한 분에게", line: "소중한 한 사람에게 한 문장 · 카드 · 이야기로 건네요.", href: "/gift/" },
+  { key: "together", title: "함께 쓰기", short: "가족 · 모임과", line: "가족 · 동료 · 모임이 링크 하나로 한 장면씩 모아요.", href: "/gift/how/" },
 ] as const;
 
 /** 가격 — 랜딩에 두지 않는다(11-30 범님: "우선은 기록하고 선물을 건네게 — 구매하게 하는 것이 아니다" · 11-16: 월 요금은 랜딩에 두지 않음). 지금은 모두 무료 */
