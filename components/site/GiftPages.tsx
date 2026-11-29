@@ -131,13 +131,14 @@ function JourneyStory({ j }: { j: JourneyView }) {
 /** 받는 날(예전 홈 #receive 개념) — 받는 분은 링크 하나로 */
 export function ReceiveDay() {
   return (
-    <section className="omx-sec" aria-labelledby="omx-rcv-h">
+    <section id="receive" className="omx-sec" aria-labelledby="omx-rcv-h">
       <p className="omx-eyebrow">받는 날</p>
       <h2 id="omx-rcv-h">받는 분은, 링크 하나로 펼쳐요.</h2>
       <ul className="omx-roles">
         <li><strong>가입 없이 바로</strong><span>링크를 열면 표지부터 바로 열려요.</span></li>
         <li><strong>한 장씩 넘기며</strong><span>글씨는 읽기 편한 크기로 바꿔 볼 수 있어요.</span></li>
         <li><strong>읽는 것으로 충분해요</strong><span>답장은 선택이에요. 다시 열어 읽을 수도 있어요.</span></li>
+        <li><strong>나에게도 간직돼요</strong><span>건넨 이야기는 내 기록에 그대로 남아, 언제든 다시 펼쳐요.</span></li>
       </ul>
       <p className="omx-sec-note">마음을 전하는 사람은 받는 사람의 기쁨을 실제보다 작게 예상하는 경우가 많았어요. (Kumar &amp; Epley, 2018, Psychological Science)</p>
     </section>

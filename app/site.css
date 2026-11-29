@@ -298,3 +298,4 @@ body{background:#f5ede0}
 .omx-teen-card dt{font-size:13px;color:#793c36}
 .omx-teen-card dd{margin:4px 0 0;font-size:17px}
 @media (max-width:860px){.omx-teen-card{grid-template-columns:1fr}}
+@media (min-width:861px){.omx-roles:has(> li:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}}
