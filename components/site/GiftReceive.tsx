@@ -6,9 +6,9 @@ import { HomeClose } from "./HomeFaq";
 import { START } from "@/lib/landing/siteMap";
 
 const RCV = {
-  stay: { src: "", alt: "" },
-  meet: { src: "/assets/journey-parents.webp", alt: "따뜻한 식탁에서 옛 사진을 함께 짚어 보는 두 세대의 손" },
-  keep: { src: "/gift-v6/kit-remember.webp", alt: "가족 사진 액자 곁에 세워 둔 이야기 카드와 봉투" },
+  stay: { src: "/assets/gift-receive.webp", alt: "저녁 거실 소파에서 휴대폰으로 받은 이야기를 읽으며 입가에 손을 대고 미소 짓는 어머니" },
+  meet: { src: "/assets/receive-together.webp", alt: "아버지와 딸이 소파에 나란히 앉아 작은 책 속 사진 한 장을 함께 짚어 보는 모습" },
+  keep: { src: "/assets/receive-keep.webp", alt: "책장 위 가족사진 액자와 작은 책 곁에 날짜 도장이 찍힌 카드를 세워 두는 손" },
 };
 
 export default function GiftReceive() {
@@ -48,7 +48,7 @@ export default function GiftReceive() {
         </li>
 
         <li className="omx-rcv-step" aria-labelledby="omx-rcv-3">
-          <div className="omx-rcv-vis"><img src={RCV.meet.src} alt={RCV.meet.alt} loading="lazy" width={760} height={507} /></div>
+          <div className="omx-rcv-vis"><img src={RCV.meet.src} alt={RCV.meet.alt} loading="lazy" width={760} height={507} style={{ objectPosition: "50% 15%" }} /></div>
           <div className="omx-rcv-txt">
             <p className="omx-rcv-no">3 · 만남</p>
             <h2 id="omx-rcv-3">읽는 것으로 충분해요</h2>

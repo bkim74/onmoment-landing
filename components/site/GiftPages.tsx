@@ -141,6 +141,7 @@ export function ReceiveDay() {
     <section id="receive" className="omx-sec" aria-labelledby="omx-rcv-h">
       <p className="omx-eyebrow">받는 날</p>
       <h2 id="omx-rcv-h">받는 분은, 링크 하나로 펼쳐요.</h2>
+      <figure className="omx-one-fig"><img src="/assets/gift-receive.webp" alt="저녁 거실 소파에서 휴대폰으로 받은 이야기를 읽으며 미소 짓는 어머니" loading="lazy" width={1536} height={1024} /></figure>
       <ul className="omx-roles">
         <li><strong>가입 없이 바로</strong><span>링크를 열면 표지부터 바로 열려요.</span></li>
         <li><strong>한 장씩 넘기며</strong><span>글씨는 읽기 편한 크기로 바꿔 볼 수 있어요.</span></li>
