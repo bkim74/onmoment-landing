@@ -10,11 +10,12 @@ const STEPS = [
 ];
 const NOTES = ["어느 여정으로 시작해도 내 기록 한 곳에 쌓여요.", "같은 사람의 카드는 그 사람의 이야기로 모여요.", "간직한 장면은 카드에서 이야기 초상으로, 책으로 자라요.", "나에게 남기는 말은 늘 나에게만 남아요."];
 
-export default function OneStory() {
+export default function OneStory({ image = false }: { image?: boolean }) {
   return (
     <section id="one-story-path" className="omx-sec omx-one" aria-labelledby="omx-one-h">
       <p className="omx-eyebrow">하나의 이야기</p>
       <h2 id="omx-one-h">어디서 시작해도,<br />이야기는 하나로 이어져요.</h2>
+      {image && <figure className="omx-one-fig"><img src="/gift-v6/story-parents.webp" alt="식탁에서 과일을 나누고, 함께 웃고, 그림을 건네는 엄마와 딸의 세 장면" loading="lazy" width={1600} height={533} /><figcaption>같은 사람과의 장면들이 모여 그 사람의 이야기가 돼요 · 이야기 초상 예시</figcaption></figure>}
       <p className="omx-sec-note">예시 · 한 사람의 이야기가 이어지는 모습</p>
       <ol className="omx-one-path">{STEPS.map((s, i) => <li key={s.label}><a href={s.href}><span className="omx-one-dot" aria-hidden="true">{i + 1}</span><strong>{s.label}</strong><span>{s.sub}</span></a></li>)}</ol>
       <ul className="omx-one-notes">{NOTES.map((n) => <li key={n}>{n}</li>)}</ul>

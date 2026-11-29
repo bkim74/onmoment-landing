@@ -54,7 +54,7 @@ export default function Home() {
             <HomeStart />
             <TwoViews />
             <WhoMap />
-            <OneStory />
+            <OneStory image />
             <HomeFaq />
             <HomeClose />
             {/* 예전 홈 구역(11-16 하나의 메인 · gift-v5 결)은 톤이 달라 홈에서 내렸다(11-30 범님: 한 페이지 한 톤). 예전 주소의 앵커는 여기로 닿게 둔다 */}
