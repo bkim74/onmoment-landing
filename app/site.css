@@ -243,3 +243,58 @@ body{background:#f5ede0}
 @media (max-width:860px){.omx-jhero{grid-template-columns:1fr;gap:22px;padding:28px 20px 16px}.omx-jhero-fig{order:-1}.omx-jcards{grid-template-columns:1fr 1fr}.omx-roles{grid-template-columns:1fr}.omx-ghero{padding-top:32px}}
 .omx-center{margin-left:auto;margin-right:auto;max-width:420px;margin-top:22px}
 .omx-jc-t,.omx-jc-m,.omx-roles strong,.omx-feat strong{word-break:keep-all}
+
+/* ── 예전 개념을 지금 톤으로(11-30) — 하나의 이야기 · 두 시선 · 여정 이야기 · 사춘기 장면 ── */
+.omx-words{font:400 18px/1.85 "Noto Serif KR",serif;color:#3d2817;word-break:keep-all}
+/* 하나의 이야기 */
+.omx-one-path{list-style:none;margin:22px auto 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;position:relative;max-width:1060px}
+.omx-one-path::before{content:"";position:absolute;left:6%;right:6%;top:22px;border-top:2px dashed #c9b394}
+.omx-one-path li{position:relative}
+.omx-one-path a{display:flex;flex-direction:column;align-items:center;gap:6px;color:#3d2817;text-decoration:none;text-align:center}
+.omx-one-dot{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fffaf1;box-shadow:0 0 0 1.5px #c9b394 inset;color:#793c36;font:400 16px "Noto Serif KR",serif}
+.omx-one-path a:hover .omx-one-dot{background:#793c36;color:#fffaf1;box-shadow:none}
+.omx-one-path strong{font:400 16px/1.35 "Noto Serif KR",serif;word-break:keep-all}
+.omx-one-path a>span:last-child{font-size:13px;line-height:1.4;color:#6b5a46;word-break:keep-all}
+.omx-one-notes{list-style:none;margin:22px auto 0;padding:0;max-width:640px;display:grid;gap:6px;font-size:16px;line-height:1.7;color:#5a4a3b}
+@media (max-width:860px){.omx-one-path{grid-template-columns:1fr;max-width:360px;text-align:left}.omx-one-path::before{left:21px;right:auto;top:22px;bottom:22px;border-top:0;border-left:2px dashed #c9b394}.omx-one-path a{flex-direction:row;align-items:center;gap:12px;text-align:left}.omx-one-path a>span:last-child{margin-left:auto}}
+/* 두 시선 */
+.omx-two-pick{max-width:640px;margin:20px auto 0;display:grid;gap:8px;text-align:left}
+.omx-two-pick button{display:flex;gap:10px;align-items:flex-start;width:100%;min-height:52px;padding:12px 14px;border:0;border-radius:12px;background:#fffaf1;box-shadow:0 0 0 1.5px #e3d5bf inset;color:#3d2817;font:400 16px/1.6 "Noto Serif KR",serif;text-align:left;cursor:pointer}
+.omx-two-pick button[aria-pressed="true"]{box-shadow:0 0 0 1.5px #793c36 inset}
+.omx-two-mark{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#f3e6d6;color:#793c36;font:500 14px/1 "Noto Sans KR",sans-serif}
+.omx-two-pick button[aria-pressed="true"] .omx-two-mark{background:#793c36;color:#fffaf1}
+.omx-two-pages{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px;margin:18px auto 0;text-align:left}
+.omx-two-page{margin:0;padding:22px 20px;border-radius:6px;background:#fffdf8;box-shadow:0 12px 28px rgba(61,40,23,.10);font:400 16px/1.85 "Noto Serif KR",serif;color:#3d2817}
+.omx-two-page.keep{background:#fbf6ec}
+.omx-two-page figcaption{margin-bottom:10px;font:500 13px "Noto Sans KR",sans-serif;color:#793c36}
+.omx-two-page p{margin:0 0 8px;word-break:keep-all}
+.omx-two-title{font-size:19px!important}
+@media (max-width:860px){.omx-two-pages{grid-template-columns:1fr}}
+/* 여정 이야기 */
+.omx-heart h2{font-size:clamp(24px,3vw,32px)}
+.omx-spread{display:grid;grid-template-columns:1fr 1fr;max-width:860px;margin:20px auto 0;border-radius:6px;overflow:hidden;box-shadow:0 14px 32px rgba(61,40,23,.12);text-align:left}
+.omx-spread-l{position:relative;background:#efe4d3}
+.omx-spread-l img{display:block;width:100%;height:100%;object-fit:cover;min-height:260px}
+.omx-spread-r{position:relative;padding:26px 24px 34px;background:#fffdf8}
+.omx-spread-by{margin:12px 0 0;font-size:13px;color:#6b5a46}
+.omx-spread-no{position:absolute;bottom:10px;right:14px;font:400 12px "Noto Serif KR",serif;color:#8b6f47}
+.omx-spread-l .omx-spread-no{left:14px;right:auto;color:#fffaf1}
+.omx-qs{list-style:none;margin:20px auto 18px;padding:0;max-width:640px;display:grid;gap:12px;text-align:left}
+.omx-qs li{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:#fffaf1;box-shadow:0 6px 18px rgba(61,40,23,.05)}
+.omx-qs em{display:block;font-style:normal;font-size:13px;color:#793c36}
+.omx-qs strong{display:block;margin-top:2px;font:400 18px/1.6 "Noto Serif KR",serif;word-break:keep-all}
+@media (max-width:860px){.omx-spread{grid-template-columns:1fr}.omx-spread-l img{min-height:200px;max-height:260px}}
+/* 사춘기 장면 */
+.omx-chipbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:#fffaf1;color:#3d2817;font:inherit;font-size:15px;cursor:pointer;box-shadow:0 1px 0 rgba(61,40,23,.06),0 4px 12px rgba(61,40,23,.05)}
+.omx-chipbtn[aria-pressed="true"]{background:#793c36;color:#fffaf1}
+.omx-teen-card{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;max-width:960px;margin:18px auto 0;text-align:left;align-items:start}
+.omx-teen-card figure{margin:0}
+.omx-teen-card img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 12px 30px rgba(61,40,23,.12)}
+.omx-teen-card figcaption{margin-top:8px;font:400 17px "Noto Serif KR",serif;text-align:center}
+.omx-teen-card dl{margin:0;display:grid;gap:10px}
+.omx-teen-card dl>div{padding:12px 16px;border-radius:12px;background:#fffaf1;box-shadow:0 0 0 1.5px #e3d5bf inset}
+.omx-teen-card dl>div.give{box-shadow:0 0 0 1.5px #e2c3bd inset}
+.omx-teen-card dl>div.next{background:#fbf6ec}
+.omx-teen-card dt{font-size:13px;color:#793c36}
+.omx-teen-card dd{margin:4px 0 0;font-size:17px}
+@media (max-width:860px){.omx-teen-card{grid-template-columns:1fr}}

@@ -6,6 +6,8 @@ import HomeStart from "@/components/site/HomeStart";
 import WhoMap from "@/components/site/WhoMap";
 import TourPath from "@/components/site/TourPath";
 import HomeKeep from "@/components/site/HomeKeep";
+import TwoViews from "@/components/site/TwoViews";
+import OneStory from "@/components/site/OneStory";
 import HomeFeatures from "@/components/site/HomeFeatures";
 import { HomeFaq, HomeClose } from "@/components/site/HomeFaq";
 
@@ -54,6 +56,8 @@ export default function Home() {
             <WhoMap />
             <TourPath />
             <HomeKeep />
+            <TwoViews />
+            <OneStory />
             <HomeFeatures />
             <HomeFaq />
             <HomeClose />
