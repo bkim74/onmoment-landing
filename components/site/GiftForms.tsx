@@ -3,10 +3,11 @@
 import { HomeClose } from "./HomeFaq";
 import { PRODUCT_NOTE } from "@/lib/landing/features";
 
+// 실제 온순간 앱 화면(11-30 범님: 실제 서비스 예시로) — Dev 의 가상 인물 예시로 찍은 받는 분 화면 · 실제 사용자 글 없음
 const NOW = [
-  { t: "한 문장", l: "고른 한 문장을 한 장에 담아 카톡이나 링크로 건네요.", k: "line" },
-  { t: "카드 한 장", l: "날짜 도장이 찍힌 카드로, 내 말 그대로 건네요.", k: "card" },
-  { t: "디지털 책", l: "모은 장면을 한 장씩 넘겨 읽는 책으로. 받는 분은 가입 없이 열어요.", k: "ebook" },
+  { t: "한 문장", l: "고른 한 문장을 내 말 그대로 담아 카톡이나 링크로 건네요.", k: "line", img: "/assets/app-gift.webp", alt: "받는 분이 연 이야기 화면 — '그 전화가 참 좋았어요', 서연님의 기록과 서연님의 말", w: 728, h: 570 },
+  { t: "카드 한 장", l: "온순간 번호와 날짜 도장이 찍힌 카드로 건네요.", k: "card", img: "/assets/app-card.webp", alt: "간직한 한 장 화면 — '별말 없었는데 오래 웃었다.', 온순간 번호와 2026년 11월 28일의 온순간 도장", w: 748, h: 534 },
+  { t: "디지털 책", l: "모은 장면을 한 장씩 읽는 책으로. 글씨 크게 · 가입 없이 열려요.", k: "ebook", img: "/assets/app-book.webp", alt: "디지털 책 화면 — 표지 '엄마에게 · 가족이 기억하는 장면들', 글씨 크게 단추, 첫 장면", w: 780, h: 1688 },
 ];
 const KITS = [
   { img: "/gift-v6/kit-parents.webp", alt: "엄마와 딸의 이야기 초상이 담긴 액자와 카드, 작은 책", t: "액자와 카드" },
@@ -27,13 +28,10 @@ export default function GiftForms() {
       <section className="omx-sec" aria-labelledby="omx-fm-now">
         <p className="omx-eyebrow">시범 운영 중 · 누구나 무료</p>
         <h2 id="omx-fm-now">지금 바로 만들 수 있어요</h2>
+        <p className="omx-sec-note">실제 온순간 화면이에요. 이야기와 이름은 가상 예시예요.</p>
         <ul className="omx-forms-now">{NOW.map((f) => (
           <li key={f.k} className={f.k}>
-            <div className="omx-forms-vis" aria-hidden="true">
-              {f.k === "line" && <p className="omx-words">“별말 없었는데<br />오래 웃었다.”</p>}
-              {f.k === "card" && <div className="omx-keep-card"><span className="omx-stamp">11.28</span><blockquote>“그 전화가<br />참 좋았어요.”</blockquote></div>}
-              {f.k === "ebook" && <div className="omx-forms-phone"><span>엄마에게</span><strong>그 저녁들이 고마워요</strong><i /><i /><i /><em>3 / 12</em></div>}
-            </div>
+            <figure className={`omx-forms-shot ${f.k}`}><img src={f.img} alt={f.alt} loading="lazy" width={f.w} height={f.h} /></figure>
             <strong>{f.t}</strong><span>{f.l}</span>
           </li>
         ))}</ul>
