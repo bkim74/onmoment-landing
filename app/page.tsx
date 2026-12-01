@@ -29,6 +29,7 @@ const ONE_STORY_STEPS: { label: string; sub: string; href: string }[] = [
 ];
 
 export const metadata: Metadata = {
+  verification: { other: { "naver-site-verification": "e931a5e278e6a730dedbbe8f2c8853e1968588a2" } },
   alternates: { canonical: "/" },
   title: "온순간 — 함께한 날들을 모아, 소중한 분에게 건네는 나의 이야기",
   description: "내 이야기를 남기고, 원하는 만큼 선물하는 온순간. 함께한 장면과 그때의 마음을 내 말로 남기고, 그중 전하고 싶은 만큼 골라 이야기 선물로 건네세요.",
