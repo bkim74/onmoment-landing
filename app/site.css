@@ -348,6 +348,7 @@ body{background:#f5ede0}
 .omx-doors li.together .omx-door-ic{background:#e9ecdf;color:#5f6b4a}
 .omx-doors strong{font:400 17px/1.35 "Noto Serif KR",serif;word-break:keep-all}
 .omx-doors a>span:last-child{font-size:14px;line-height:1.45;color:#6b5a46;word-break:keep-all}
+.omx-door-l{display:block;text-wrap:balance}
 .omx-start-v2 .omx-start-go{text-align:center}
 .omx-start-v2 .omx-quiet{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-size:15px;color:#793c36}
 .omx-start-fig{margin:0}
@@ -471,11 +472,13 @@ img[src*="journey-self3"]{object-position:30% 50%}
 /* ── 처음 랜딩의 글 살리기(11-30) — 첫 화면 위 한 줄 · 두 권의 책 위 메모 · 마무리 위 한 줄 ── */
 .omx-start-why>p.omx-start-brand{margin:0 0 12px;font:400 18px/1.5 "Noto Serif KR",serif;letter-spacing:.02em;color:#793c36;text-align:left}
 .omx-start-fig{position:relative}
-.omx-start-note{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);width:min(82%,380px);padding:16px 18px 14px;border-radius:12px;background:rgba(255,250,241,.94);box-shadow:0 10px 26px rgba(61,40,23,.16);text-align:left}
-.omx-start-note p{margin:0;font:400 17px/1.75 "Noto Serif KR",serif;color:#3d2817;word-break:keep-all}
-.omx-start-note span{display:block;margin-top:6px;font-size:13px;letter-spacing:.04em;color:#793c36}
+/* 그림 위 글(12-01 범님 "위치가 너무 정직") — 가운데 상자 대신, 책 곁에 끼워 둔 쪽지처럼 오른쪽 아래 모서리에 살짝 비껴 걸침 */
+.omx-start-note{position:absolute;right:-18px;bottom:40px;width:240px;padding:18px 20px 14px;border-radius:3px;background:#fffaf1;box-shadow:0 1px 0 #eadcc6,0 14px 30px rgba(61,40,23,.2);transform:rotate(-2deg);transform-origin:right bottom;text-align:left}
+.omx-start-note::before{content:"";position:absolute;left:22px;top:0;width:34px;height:2px;background:#793c36;opacity:.55}
+.omx-start-note p{margin:0;font:400 14.5px/1.8 "Noto Serif KR",serif;color:#3d2817;word-break:keep-all;text-wrap:balance}
+.omx-start-note span{display:block;margin-top:10px;text-align:right;font:400 12px/1.5 "Noto Serif KR",serif;letter-spacing:.04em;color:#793c36}
 .omx-close.has-image .omx-close-card .omx-eyebrow{margin:0 0 10px;text-align:inherit}
-@media (max-width:860px){.omx-start-note{bottom:46px;width:min(86%,300px);padding:12px 14px}.omx-start-note p{font-size:15px}}
+@media (max-width:860px){.omx-start-note{right:-4px;bottom:-26px;width:min(84%,262px);padding:14px 14px 10px}.omx-start-fig figcaption{margin-top:40px}.omx-start-note::before{left:16px}.omx-start-note p{font-size:13.5px;line-height:1.75;letter-spacing:-.01em}}
 /* 여정 카드 — 같은 줄은 같은 높이(설명 길이가 달라도 아랫선이 맞게 · 11-30 범님) */
 .omx-jcards li{display:flex}
 .omx-jcards a{flex:1}
