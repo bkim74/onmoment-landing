@@ -14,7 +14,7 @@ export default function HomeStart() {
   return (
     <section className="omx-start omx-start-v2" aria-labelledby="omx-start-h">
       <div className="omx-start-why">
-        <p className="omx-eyebrow omx-start-brand">온순간, 가장 나답게.</p>
+        <p className="omx-eyebrow omx-start-brand">온순간, 가장 나다운 기록.</p>
         <h1 id="omx-start-h">오늘의 한 줄이<br />소중한 분에게 건네는<br />이야기가 돼요.</h1>
         <p>흩어지는 하루를 내 말 그대로 남기고,<br />원할 때 골라 선물해요.</p>
         <ul className="omx-doors" aria-label="온순간에서 쓰는 세 가지">
