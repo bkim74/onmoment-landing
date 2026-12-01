@@ -19,7 +19,7 @@ export default function HomeStart() {
         <p>흩어지는 하루를 내 말 그대로 남기고,<br />원할 때 골라 선물해요.</p>
         <ul className="omx-doors" aria-label="온순간에서 쓰는 세 가지">
           {WAYS.map((w) => (
-            <li key={w.key} className={w.key}><a href={w.href}><span className="omx-door-ic">{ICON[w.key]}</span><strong>{w.title}</strong><span>{w.short}</span></a></li>
+            <li key={w.key} className={w.key}><a href={w.href}><span className="omx-door-ic">{ICON[w.key]}</span><strong>{w.title}</strong><span>{w.short.map((l) => <span key={l} className="omx-door-l">{l}</span>)}</span></a></li>
           ))}
         </ul>
         <div className="omx-start-go">
