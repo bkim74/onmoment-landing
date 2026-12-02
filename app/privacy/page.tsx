@@ -230,7 +230,7 @@ export default function PrivacyPage() {
               },
               {
                 name: "Google AI — Gemini API (미국)",
-                purpose: "AI 비춤 처리. API를 통한 처리 결과는 Google의 AI 학습에 사용되지 않습니다.",
+                purpose: "AI 비춤 처리 · 긴 이야기 담기에서 다시 볼 말 고르기(강의 · 다른 분과 나눈 대화는 이름을 휴대폰에서 가명으로 바꾼 문장만 전달되고, 전문은 전달되지 않습니다). API로 보낸 자료는 Google의 AI 학습에 쓰이지 않습니다. 다만 악용 방지를 위해 Google이 최대 55일 보관할 수 있습니다.",
               },
               {
                 name: "OpenAI — Images API (미국)",
