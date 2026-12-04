@@ -21,7 +21,7 @@ export default function SiteHeader() {
         <div className="omx-end">
           <MapSheet />
           <a className="omx-records" href={RECORDS} data-app-link>내 기록</a>
-          <a className="omx-cta" href={START("site-head")} data-app-link>시작하기 <span aria-hidden="true">↗</span></a>
+          <a className="omx-cta" href={START("site-head")} data-app-link><span className="omx-pill">시작하기 <span aria-hidden="true">↗</span></span></a>
         </div>
       </div>
     </header>

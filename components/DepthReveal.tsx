@@ -17,7 +17,7 @@ export default function DepthReveal() {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-controls="depth-reveal-why-one-line"
-        className="text-[12px] tracking-[0.14em] text-wood-natural/50 transition-colors duration-300 hover:text-wood-natural"
+        className="py-[12px] -my-[12px] text-[12px] tracking-[0.14em] text-wood-natural/50 transition-colors duration-300 hover:text-wood-natural"
       >
         {open ? "· 다시 접기 ·" : "· 한 겹 더 들여다보기 ·"}
       </button>
@@ -46,7 +46,7 @@ export default function DepthReveal() {
           <a
             href="/journal/soul-mirror"
             tabIndex={open ? 0 : -1}
-            className="om-ko mt-7 inline-block text-[12.5px] text-wood-natural/60 underline underline-offset-4 transition-colors hover:text-wood-natural"
+            className="om-ko mt-[calc(1.75rem-11.5px)] mb-[-11.5px] py-[11.5px] inline-block text-[12.5px] text-wood-natural/60 underline underline-offset-4 transition-colors hover:text-wood-natural"
           >
             더 깊이 들여다보기 →
           </a>

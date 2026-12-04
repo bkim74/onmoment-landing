@@ -16,8 +16,10 @@ export default function MapSheet() {
   return (
     <>
       <button ref={btn} type="button" className="omx-mapbtn" aria-expanded={open} aria-controls="omx-map-sheet" onClick={() => setOpen((v) => !v)}>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" /><path d="M9 4v14M15 6v14" /></svg>
-        {open ? "닫기" : "지도"}
+        <span className="omx-pill">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" /><path d="M9 4v14M15 6v14" /></svg>
+          {open ? "닫기" : "지도"}
+        </span>
       </button>
       {open && createPortal(
         <div id="omx-map-sheet" className="omx-sheet" role="dialog" aria-modal="true" aria-label="온순간 지도">
