@@ -35,7 +35,7 @@ export default function PrivacyPage() {
             <p className="mt-3 text-[12px] text-wood-natural/50">— 김범 · 온순간</p>
             <a
               href="/principles"
-              className="mt-2 block text-[12px] underline underline-offset-2 text-wood-natural/60 hover:text-wood-natural transition-colors"
+              className="mt-[calc(0.5rem-12px)] mb-[-12px] py-[12px] block text-[12px] underline underline-offset-2 text-wood-natural/60 hover:text-wood-natural transition-colors"
             >
               기록을 대하는 방식 →
             </a>
@@ -357,7 +357,7 @@ export default function PrivacyPage() {
         <div className="pt-10">
           <Link
             href="/"
-            className="text-[11px] uppercase tracking-[0.15em] text-wood-natural/50 hover:text-wood-natural transition-colors"
+            className="inline-block py-[14px] -my-[14px] text-[11px] uppercase tracking-[0.15em] text-wood-natural/50 hover:text-wood-natural transition-colors"
           >
             ← 온순간으로 돌아가기
           </Link>
