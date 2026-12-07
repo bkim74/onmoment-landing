@@ -106,7 +106,7 @@ export default function CoreTry() {
           </div>
         </section>
 
-        <section className="omc-sec" style={{ gap: 10 }} aria-labelledby="omc-h3">
+        <section id="who" className="omc-sec" style={{ gap: 10 }} aria-labelledby="omc-h3">{/* 옛 누구에게(#who) 앵커를 이어받음 — 사이트 지도 /#who */}
           <h2 id="omc-h3">지금 내 자리는요?</h2>
           <p className="omc-t17" style={{ marginBottom: 6 }}>고르면 그 자리에 맞는 질문 하나로 시작해요.</p>
           {GROUPS.map((g, gi) => (
