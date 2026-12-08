@@ -95,7 +95,7 @@ export default function ChilsunDoor() {
           </div>
 
           <a href={href} className="omc-btn" style={{ marginTop: 18 }}>이 줄로 시작하기</a>
-          <p className="omc-t15">앱이 열리면 이 줄이 이미 들어가 있어요. 가입은 카드를 간직할 때 해요. 그전에는 이 기기에만 머물러요.</p>
+          <p className="omc-t15">앱이 열리면 이 줄이 ‘그때 그분이 한 말’ 칸에 들어가 있어요. 가입은 준비 공간을 만들 때 해요. 그전에는 이 기기에만 머물러요.</p>
         </section>
 
         <section className="omc-trust" style={{ paddingTop: 48 }} aria-label="믿음 두 줄">
