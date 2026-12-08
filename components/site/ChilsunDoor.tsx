@@ -18,7 +18,9 @@ export default function ChilsunDoor() {
   const other = mom ? "아빠" : "엄마";
   const typed = text.trim();
   const line = typed || (mom ? "밥은 먹고 다니니" : "천천히 가도 늦지 않다");
-  const href = `${APP}/start?src=journey-parents${typed ? `#l=${encodeURIComponent(typed)}` : ""}`;
+  // 칠순 문 → 앱의 선물 준비(/prepare)로 바로 · 호칭(to=엄마 · 아빠)과 행사(o=seventy)를 함께 · 적은 줄은 # 뒤(l=)로만(서버로 가지 않음 · 12-09)
+  const next = `/prepare?j=parents&o=seventy&to=${encodeURIComponent(who)}`;
+  const href = `${APP}/start?src=journey-parents&next=${encodeURIComponent(next)}${typed ? `#l=${encodeURIComponent(typed)}` : ""}`;
   const onText = (v: string) => {
     setText(v);
     try { localStorage.setItem(KEY, v); } catch {}
