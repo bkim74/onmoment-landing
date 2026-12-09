@@ -116,7 +116,7 @@ export default function CoreTry() {
                 const first = gi === 0 && di === 0;
                 const cls = `omc-door${first ? " first" : ""}`;
                 return d.key === "parents" ? (
-                  <a key={d.key} href="/gift/parents/" className={cls}>{d.label}<span aria-hidden="true">›</span></a>
+                  <a key={d.key} href="/new/parents/" className={cls}>{d.label}<span aria-hidden="true">›</span></a>
                 ) : (
                   <button key={d.key} type="button" className={cls} onClick={() => pick(d)}>{d.label}<span aria-hidden="true">›</span></button>
                 );

@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { MAIN_JOURNEYS, SELF_SIDE } from "@/lib/landing/oneMain";
 import { getPackages } from "@/lib/landing/packages";
-import CoreTry from "@/components/site/CoreTry";
+import HomeStart from "@/components/site/HomeStart";
+import WhoMap from "@/components/site/WhoMap";
+import TwoViews from "@/components/site/TwoViews";
+import OneStory from "@/components/site/OneStory";
 import { HomeFaq, HomeClose } from "@/components/site/HomeFaq";
 
 // 하나의 메인(2026-11-16 전달서) — 이야기 선물을 앞에, 예전 메인의 개인 기록 · 이벤트 · 권리 안내를 같은 브랜드 안에 흡수한다.
@@ -49,7 +52,10 @@ export default function Home() {
             {/* 첫 화면(11-30 고객 피드백 · 시안 D 범님 승인) — 왜 · 세 걸음 그림 · 바로 시작. 둘러볼 분은 누구에게(B) · 1분 둘러보기(A) · 머리의 지도(C) */}
             {/* 11-30 범님 '첫 페이지 최선으로': 다섯 구역 — 세 문(첫 화면) → 직접 눌러 보는 깨달음 → 누구와 → 하나의 이야기 → 물음 · 마무리.
                 1분 둘러보기 · 내 말이 남는 과정 · 할 수 있는 것은 각 길의 페이지(오늘 한 장 · 간직하는 한 장 · 함께 쓰는 법)에 있다 */}
-            <CoreTry />
+            <HomeStart />
+            <TwoViews />
+            <WhoMap />
+            <OneStory image />
             <HomeFaq />
             <HomeClose image />
             {/* 예전 홈 구역(11-16 하나의 메인 · gift-v5 결)은 톤이 달라 홈에서 내렸다(11-30 범님: 한 페이지 한 톤). 예전 주소의 앵커는 여기로 닿게 둔다 */}
