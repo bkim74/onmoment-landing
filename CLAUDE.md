@@ -23,6 +23,7 @@
 - 초대 링크: `https://onmoment.kr/?code=…&src=…` — `public/landing/invite-link.js` 가 이 탭의 앱 버튼을 `app.onmoment.kr/invite` 로 바꾼다. 코드 없는 방문자는 그대로
 - `scripts/fonts/` · `.env*` 커밋 금지
 - 프리뷰 URL (`onmoment-feature.vercel.app`, `localhost`) landing copy 잔존 금지
+- 문구 기준 = 앱과 같은 `docs/17-brand-voice-contract.md`(onmoment 저장소 · 낮추는 말 금지 · 청함 → 충분 → 결과 → 선택) · 커밋 전 `scripts/verify-assets.sh` 부정문 검사 통과
 - Privacy/Terms 법적 고지 부정문 유지 (예외)
 - Landing 확정 표현 원복 금지: "있는 그대로 담습니다" · "이야기로 남습니다" · "내가 정합니다" · "나만의 공간으로 시작합니다"
 

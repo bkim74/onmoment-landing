@@ -131,7 +131,7 @@ export default function PrinciplesPage() {
           </div>
           <Link
             href="/"
-            className="mt-6 block text-[11px] uppercase tracking-[0.15em] text-wood-natural/50 hover:text-wood-natural transition-colors"
+            className="mt-[calc(1.5rem-14px)] mb-[-14px] py-[14px] block text-[11px] uppercase tracking-[0.15em] text-wood-natural/50 hover:text-wood-natural transition-colors"
           >
             ← 온순간으로 돌아가기
           </Link>

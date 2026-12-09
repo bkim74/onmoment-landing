@@ -244,7 +244,7 @@ export default function StoryPage() {
           <div className="mt-10 text-center">
             <a
               href="/journal/soul-mirror"
-              className="text-[11px] text-wood-natural/50 underline underline-offset-4 transition-colors hover:text-wood-natural"
+              className="inline-block py-[14px] -my-[14px] text-[11px] text-wood-natural/50 underline underline-offset-4 transition-colors hover:text-wood-natural"
             >
               이 방의 안쪽으로 →
             </a>
@@ -375,7 +375,7 @@ export default function StoryPage() {
           </p>
           <a
             href="/first-page-kit"
-            className="mt-6 inline-block text-[11px] text-wood-natural/55 underline underline-offset-2 transition-colors hover:text-wood-natural"
+            className="mt-[calc(1.5rem-13px)] mb-[-13px] py-[13px] inline-block text-[11px] text-wood-natural/55 underline underline-offset-2 transition-colors hover:text-wood-natural"
           >
             이 여정이 어떻게 시작되는지 보기 →
           </a>
@@ -383,7 +383,7 @@ export default function StoryPage() {
           {/* 깊이층 문턱(§03) — 「한 문장 뒤의 삶」이 열렸으므로 카드→책→시간 축이 정확히 맞물린다 */}
           <a
             href="/journal/the-life-behind-a-line"
-            className="mt-3 block text-[11px] text-wood-natural/50 underline underline-offset-2 transition-colors hover:text-wood-natural"
+            className="mt-[calc(0.75rem-13px)] mb-[-13px] py-[13px] block text-[11px] text-wood-natural/50 underline underline-offset-2 transition-colors hover:text-wood-natural"
           >
             한 문장 뒤를 보다 →
           </a>
@@ -415,15 +415,15 @@ export default function StoryPage() {
           </div>
 
           <div className="flex flex-wrap gap-5 text-[11px] text-wood-natural/50">
-            <a href="/principles" className="transition-colors hover:text-wood-natural underline underline-offset-2">
+            <a href="/principles" className="py-[13px] -my-[13px] transition-colors hover:text-wood-natural underline underline-offset-2">
               기록을 대하는 방식
             </a>
             <span>·</span>
-            <a href="/privacy" className="transition-colors hover:text-wood-natural underline underline-offset-2">
+            <a href="/privacy" className="py-[13px] -my-[13px] transition-colors hover:text-wood-natural underline underline-offset-2">
               개인정보 처리방침
             </a>
             <span>·</span>
-            <a href="/terms" className="transition-colors hover:text-wood-natural underline underline-offset-2">
+            <a href="/terms" className="py-[13px] -my-[13px] transition-colors hover:text-wood-natural underline underline-offset-2">
               이용약관
             </a>
           </div>
@@ -472,7 +472,7 @@ export default function StoryPage() {
 
           <Link
             href="/journal"
-            className="text-[11px] uppercase tracking-[0.15em] text-wood-natural/50 transition-colors hover:text-wood-natural"
+            className="inline-block py-[14px] -my-[14px] text-[11px] uppercase tracking-[0.15em] text-wood-natural/50 transition-colors hover:text-wood-natural"
           >
             저널 더 읽기 →
           </Link>

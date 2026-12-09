@@ -194,7 +194,7 @@ export default function TermsPage() {
           </p>
           <a
             href={`mailto:${CONTACT}`}
-            className="mt-3 inline-block text-[14px] underline underline-offset-2 hover:text-wood-natural transition-colors"
+            className="mt-[calc(0.75rem-10px)] mb-[-10px] py-[10px] inline-block text-[14px] underline underline-offset-2 hover:text-wood-natural transition-colors"
           >
             {CONTACT}
           </a>
@@ -206,7 +206,7 @@ export default function TermsPage() {
         <div className="pt-10">
           <Link
             href="/"
-            className="text-[11px] uppercase tracking-[0.15em] text-wood-natural/50 hover:text-wood-natural transition-colors"
+            className="inline-block py-[14px] -my-[14px] text-[11px] uppercase tracking-[0.15em] text-wood-natural/50 hover:text-wood-natural transition-colors"
           >
             ← 온순간으로 돌아가기
           </Link>
