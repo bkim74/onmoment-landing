@@ -12,7 +12,7 @@ window.ONMOMENT_PRICES = {
     wall:{label:'초상 포토월 패널 A1',use:'초상 둘레에 가족 한 줄이 놓여요. 사진 찍는 자리가 돼요.',price:59000,unit:'set'},
     favor:{label:'답례 이야기 카드',use:'초상 앞면에 하객마다 다른 가족 한 줄, 원하는 분께는 QR까지 담아요.',price:1200,unit:'per',min:30},
     favor_drip:{label:'답례 카드 + 드립백',use:'답례 이야기 카드에 스페셜티 드립백 1개를 더해요.',price:3900,unit:'per',min:30},
-    book:{label:'그분께 드리는 책 양장',use:'모인 말 전부를 양장 책으로 담아요. 디지털 책은 기본으로 드려요.',price:49000,unit:'set'},
+    book:{label:'그분께 드리는 책 양장',use:'모인 말 전부를 양장 책으로 담아요. 디지털 책은 기본으로 드려요.',price:69000,unit:'set'},
     frame:{label:'초상 액자 8×10',use:'잔치 뒤 집에 두고 보는 한 장이에요.',price:39000,unit:'set'},
     live:{label:'라이브 월',use:'화면이 있는 곳에서 큰 화면에 초상과 하객 한 줄이 떠올라요. 오늘의 선물 나눔(추첨)도 함께해요.',price:29000,unit:'set'},
     capsule:{label:'18살 타임캡슐',use:'하객이 남긴 첫해 한 줄을 봉인해 열여덟 살 생일에 우편으로 보내요.',price:29000,unit:'set'},
