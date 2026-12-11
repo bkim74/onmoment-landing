@@ -132,7 +132,7 @@ home=home.replace('한 줄로 시작해,<br>다시 펼쳐보고 싶은 이야기
 home=home.replace('내 첫 한 쪽 만나보기 ↗','내 첫 한 줄 남기기 ↗',1)
 home=home.replace('<a class="hero-link" href="#gifts">어떤 선물이 되는지 볼까요 ↓</a>','<a class="hero-link" href="#book-event">첫 책 선물 이벤트 · 11월 26일까지 ↓</a>' if EVENT_ON else '<a class="hero-link" href="#gifts">어떤 선물이 되는지 볼까요 ↓</a>',1)
 home=home.replace('<a href="/#gifts">세 가지 선물</a><a href="/#journeys">일곱 여정</a>','<a href="#book-event">책 선물</a><a href="/#journeys">일곱 여정</a>' if EVENT_ON else '<a href="/#gifts">세 가지 선물</a><a href="/#journeys">일곱 여정</a>',1)
-home=home.replace('지금은 누구나 시작할 수 있는 시범 운영 중 · 이야기와 이미지는 가상 예시이며, 비춤·편집·카드·책·함께 쓰기는 완성 방향을 보여줍니다.','지금은 누구나 시작할 수 있는 시범 운영 중 · 이 페이지의 이야기와 이미지는 가상 예시입니다. 유료 요금제'+('·책 선물 이벤트' if EVENT_ON else '')+'·종이책 주문은 준비 중이며, 확정 조건은 시작 전에 안내합니다.',1)
+home=home.replace('지금은 누구나 시작할 수 있는 시범 운영 중 · 이야기와 이미지는 가상 예시이며, 비춤·편집·카드·책·함께 쓰기는 완성 방향을 보여줍니다.','지금은 누구나 시작할 수 있는 시범 운영 중 · 이 페이지의 이야기와 이미지는 가상 예시입니다. AI 동참'+('·책 선물 이벤트' if EVENT_ON else '')+'·종이책 마련은 준비 중이며, 확정 조건은 시작 전에 안내합니다.',1)
 home=home.replace('오늘의 나를 남겨보기 ↗</a></section>','오늘의 나를 남겨보기 ↗</a><p class="launch-brand-line">온순간, 가장 나답게.</p></section>',1)
 PAGES['home']=with_availability(home)
 # 온순간 가치 동참 — 따로 한 쪽(홈에는 바닥글 링크만)
