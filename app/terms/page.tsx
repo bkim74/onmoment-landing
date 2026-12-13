@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const CONTACT = "hello@onmoment.kr";
-const UPDATED = "2026년 11월";
+const UPDATED = "2026년 12월";
 
 export default function TermsPage() {
   return (
@@ -179,7 +179,7 @@ export default function TermsPage() {
             </p>
             <div className="mt-2 rounded-xl border border-wood-natural/15 px-4 py-3 text-[13px] text-wood-natural/70">
               <p>정신건강 위기상담 전화: <strong>1577-0199</strong> (24시간)</p>
-              <p className="mt-0.5">자살예방상담전화: <strong>1393</strong></p>
+              <p className="mt-0.5">자살예방상담전화: <strong>109</strong> (24시간)</p>
             </div>
           </div>
         </section>
