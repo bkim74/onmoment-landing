@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const CONTACT = "hello@onmoment.kr";
-const UPDATED = "2026년 11월";
+const UPDATED = "2026년 12월";
 
 export default function PrivacyPage() {
   return (
@@ -80,7 +80,7 @@ export default function PrivacyPage() {
           <div className="space-y-6 text-[14px] leading-relaxed text-coffee-deep/80">
             <div>
               <p className="mb-1 font-medium text-coffee-deep">계정 정보</p>
-              <p>로그인에 사용한 이메일 주소와 인증 토큰을 저장합니다. 비밀번호는 암호화되어 저장되며 운영자도 조회할 수 없습니다.</p>
+              <p>로그인에 사용한 이메일 주소와 인증 토큰을 저장합니다. 비밀번호는 암호화되어 저장되며 운영자도 조회할 수 없습니다. 카카오로 로그인하면 카카오 계정 식별값과 카카오 화면에서 동의하신 항목을 카카오에서 받아 저장합니다.</p>
             </div>
             <div>
               <p className="mb-1 font-medium text-coffee-deep">나의 이야기 초상</p>
@@ -104,6 +104,25 @@ export default function PrivacyPage() {
                 준비하는 분이 만든 이야기 선물에, 초대 링크로 들어온 가족이 남긴 이름과 글을 저장합니다. 글은 준비하는 분의 키로 암호화해 보관하며,
                 준비하는 분과 완성된 링크를 받은 분만 읽을 수 있습니다. 글을 쓴 분은 완성 전까지 같은 기기에서 고칠 수 있고, 준비하는 분이 계정을 삭제하면 함께 삭제됩니다.
               </p>
+              <p className="mt-2">
+                글을 쓰는 화면에서 질문 받기 · 다시 읽기 · 다듬기 같은 글쓰기 도움을 쓰면, 쓴 글이 Google AI(Gemini API)로 전송되어 처리됩니다.
+                가입하지 않은 분도 내 글의 열람 · 정정 · 삭제를 아래 이메일로 요청할 수 있습니다.
+              </p>
+            </div>
+            <div>
+              <p className="mb-1 font-medium text-coffee-deep">선물을 받은 분의 답장</p>
+              <p>
+                선물을 받은 분이 남긴 한 줄과 이름(적은 경우)을 저장합니다. 보낸 분의 키로 암호화해 보관하고 보낸 분만 읽을 수 있습니다.
+              </p>
+              <p className="mt-2">
+                답장은 보낸 분이 계정을 유지하는 동안 보관되며, 답장을 쓴 분은 아래 이메일로 삭제를 요청할 수 있습니다.
+              </p>
+            </div>
+            <div>
+              <p className="mb-1 font-medium text-coffee-deep">선물에 담은 목소리</p>
+              <p>
+                선물을 건넬 때 사용자가 직접 녹음해 담은 목소리(최대 30초)는 암호화해 보관하고, 그 선물을 받는 분만 들을 수 있습니다. 계정을 삭제하면 함께 삭제됩니다.
+              </p>
             </div>
             <div>
               <p className="mb-1 font-medium text-coffee-deep">사용자가 남긴 기록</p>
@@ -113,14 +132,29 @@ export default function PrivacyPage() {
               </p>
             </div>
             <div>
+              <p className="mb-1 font-medium text-coffee-deep">몸 기록과 민감한 내용</p>
+              <p>
+                사용자가 원해서 고른 몸 상태(몸을 나타내는 낱말 · 통증 부위와 정도 · 수면 · 움직임)를 저장합니다. 이 기록은 건강에 관한 정보이며, 고르지 않아도 서비스를 그대로 이용할 수 있습니다. 통증 · 수면 · 움직임 기록은 나 탭에서 따로 동의한 경우에만 AI 비춤에 쓰이고, 몸을 나타내는 낱말은 AI로 보내지 않습니다.
+              </p>
+              <p className="mt-2">
+                글에는 사용자가 스스로 건강이나 신앙 같은 민감한 내용을 적을 수 있습니다. 온순간은 종교나 신념을 묻거나 분류하지 않습니다. 글에 직접 적은 내용은 AI 비춤이 켜져 있으면 글과 함께 처리됩니다.
+              </p>
+              <p className="mt-2">
+                자해 위험을 나타내는 표현이 있는지 자동으로 살펴 상담 전화를 안내하고, 그런 글은 모임에 바로 공개하지 않습니다. 진단이나 점수는 남기지 않습니다.
+              </p>
+              <p className="mt-2">
+                몸 기록을 지우고 싶으면 아래 이메일로 요청할 수 있습니다.
+              </p>
+            </div>
+            <div>
               <p className="mb-1 font-medium text-coffee-deep">기록 원문의 보호</p>
               <p>
-                기록 원문은 저장소와 백업에서 그대로 읽히지 않도록 암호화해 보관합니다.
+                직접 쓴 조각과 카드의 글은 저장소와 백업에서 그대로 읽히지 않도록 사용자마다 다른 키로 암호화해 보관합니다. 이름 · 관계, AI가 만든 분석 글과 그중 고른 문장, 일부 예전 글에는 이 사용자별 암호화가 적용되지 않으며, 본인 확인과 접근 권한으로 보호합니다.
                 AI 비춤과 아침 회귀, 선물 표시를 위해 서버가 필요한 범위에서 기록을 처리할 수 있지만,
                 일반 관리자 화면에서 사용자의 기록 원문이 노출되지 않도록 설계했습니다.
               </p>
               <p className="mt-2">
-                AI 비춤이 허용된 기록의 텍스트는 AI 제공자(Gemini)에 전송될 수 있습니다.
+                AI 비춤이 허용된 기록의 텍스트와 사진은 AI 제공자(Gemini)에 전송될 수 있습니다.
                 또한 시스템 최고권한이나 복구·장애 대응을 위한 제한된 운영 경로까지 포함하면,
                 기록 접근 가능성을 완전히 배제하는 구조는 아닙니다.
               </p>
@@ -128,9 +162,13 @@ export default function PrivacyPage() {
             <div>
               <p className="mb-1 font-medium text-coffee-deep">사진</p>
               <p>
-                사용자가 직접 첨부한 사진은 비공개 저장소에 암호화되어 저장됩니다.
+                사용자가 직접 첨부한 사진은 비공개 저장소에 저장됩니다. 일반 기록 사진에는 글과 같은 사용자별 암호화가 적용되지 않습니다.
                 접근은 서명된 임시 URL을 통해서만 가능하며, URL은 일정 시간 후 만료됩니다.
-                사진 원본은 본인 외에 열람되지 않습니다.
+                사진은 본인만 볼 수 있으며, 건네거나 함께 보기로 직접 고른 사진만 받는 분께 보입니다.
+              </p>
+              <p className="mt-2">
+                적어 둔 글을 사진으로 올리면 글로 옮기기 위해, 사진이 담긴 기록을 비추거나 사진으로 책을 엮으면 그 장면을 읽기 위해
+                사진의 사본이 Google AI(Gemini API)로 전송될 수 있습니다.
               </p>
             </div>
             <div>
@@ -145,7 +183,7 @@ export default function PrivacyPage() {
             <div>
               <p className="mb-1 font-medium text-coffee-deep">AI 비춤 처리</p>
               <p>
-                입력하신 문장은 AI 비춤 기능을 위해 Google AI(Gemini API)를 통해 처리됩니다.
+                입력하신 문장과 위에 적은 사진은 AI 비춤과 글 옮기기 기능을 위해 Google AI(Gemini API)를 통해 처리됩니다.
                 처리 결과는 사용자의 계정에만 저장됩니다.
               </p>
               <p className="mt-2">
@@ -173,7 +211,7 @@ export default function PrivacyPage() {
               "정확한 위치 정보 (GPS 좌표 등)",
               "광고 식별자 (IDFA, GAID 등)",
               "연락처 주소록",
-              "마이크 녹음 원본 (음성은 텍스트 변환 후 원본 미저장)",
+              "말로 쓰기의 녹음 원본 (글로 바뀐 내용만 저장합니다. 음성 인식은 사용하는 브라우저나 기기의 기능으로 이루어지며, 그 제공사의 서버에서 처리될 수 있습니다. 선물에 직접 담은 목소리는 §2에 따라 저장합니다)",
               "광고 타깃팅 또는 행동 추적 쿠키",
               "신용카드·결제 정보 (현재 유료 결제 기능 없음)",
             ].map((item) => (
@@ -204,6 +242,13 @@ export default function PrivacyPage() {
               </p>
             </div>
             <div>
+              <p className="mb-1 font-medium text-coffee-deep">모임과 나누기</p>
+              <p>
+                모임이나 나누기에 올리기로 직접 고른 글의 사본만, 고른 범위의 분께 보입니다. 모임을 연 분도 다른 분의 원래 기록은 볼 수 없습니다.
+                나눈 글은 언제든 거둘 수 있고, 거두면 나눈 사본의 글이 지워집니다.
+              </p>
+            </div>
+            <div>
               <p className="mb-1 font-medium text-coffee-deep">온순간 운영자</p>
               <p>
                 서비스 운영, 보안, 오류 대응에 필요한 범위 내에서만 접근합니다.
@@ -215,46 +260,86 @@ export default function PrivacyPage() {
 
         <hr className="hairline" />
 
-        {/* §5 제3자 처리자 */}
+        {/* §5 처리 위탁과 국외 이전 — 항목: 이전 항목 · 국가 · 시기와 방법 · 받는 자와 연락처 · 목적 · 보유 기간 · 거부 방법과 효과 */}
         <section className="py-10">
-          <p className="eyebrow mb-5">§5&nbsp; 제3자 처리자</p>
+          <p className="eyebrow mb-5">§5&nbsp; 처리 위탁과 국외 이전</p>
           <p className="mb-5 text-[14px] text-coffee-deep/80 leading-relaxed">
-            서비스 운영을 위해 아래 제3자 서비스를 사용합니다.
-            각 서비스는 해당 서비스의 개인정보 처리방침에 따라 데이터를 처리합니다.
+            서비스를 제공하는 데 필요한 처리와 보관을 아래 회사에 맡기며, 이 과정에서 개인정보가 국외로 이전됩니다.
+            개인정보 보호법 제28조의8에 따라 이전되는 내용을 알립니다.
           </p>
-          <div className="space-y-4 text-[14px] leading-relaxed text-coffee-deep/80">
+          <div className="space-y-8 text-[14px] leading-relaxed text-coffee-deep/80">
             {[
               {
                 name: "Supabase (미국)",
-                purpose: "데이터베이스 호스팅 및 인증. 저장된 데이터는 암호화됩니다.",
+                contact: "privacy@supabase.com",
+                purpose: "데이터베이스 · 파일 보관 및 로그인 인증",
+                items: "계정 정보와 §2에 적은 모든 저장 정보",
+                when: "가입하고 기록을 저장할 때 암호화된 통신으로 전송",
+                keep: "계정을 유지하는 동안 · 삭제 뒤 백업에 최대 35일",
+                refuse: "서비스 제공에 꼭 필요한 보관이어서, 원하지 않으면 계정 삭제로 멈출 수 있습니다.",
               },
               {
-                name: "Google AI — Gemini API (미국)",
-                purpose: "AI 비춤 처리 · 긴 이야기 담기에서 다시 볼 말 고르기(강의 · 다른 분과 나눈 대화는 이름을 휴대폰에서 가명으로 바꾼 문장만 전달되고, 전문은 전달되지 않습니다). API로 보낸 자료는 Google의 AI 학습에 쓰이지 않습니다. 다만 악용 방지를 위해 Google이 최대 55일 보관할 수 있습니다.",
+                name: "Google — Gemini API (미국)",
+                contact: "https://support.google.com/policies",
+                purpose: "AI 비춤, 사진 속 글 옮기기, 글쓰기 도움, 긴 이야기 담기에서 다시 볼 말 고르기",
+                items: "비춤이 허용된 기록의 글과 사진 사본. 긴 이야기 담기에서는 이름을 휴대폰에서 가명으로 바꾼 문장만 전달되고 전문은 전달되지 않습니다. 몸 기록은 따로 동의한 경우에만 포함됩니다.",
+                when: "해당 기능을 쓸 때 암호화된 통신으로 전송",
+                keep: "AI 학습에 쓰이지 않으며, 악용 방지를 위해 Google이 최대 55일 보관할 수 있습니다.",
+                refuse: "나 탭에서 AI 비춤을 끄면 전송되지 않습니다. 기록은 그대로 이용할 수 있습니다.",
               },
               {
                 name: "OpenAI — Images API (미국)",
-                purpose: "나의 이야기 초상 그림 제작(시범 기간에는 온순간이 정한 분께만). 이번 초상에 직접 고른 사진 속 그분 부분(잘라낸 이미지)과 고른 기록 문장 · 부르는 이름만 전달되고, 다른 기록은 전달되지 않습니다. API로 보낸 자료는 OpenAI의 모델 학습에 쓰이지 않습니다. 다만 악용 방지를 위해 OpenAI가 최대 30일 보관할 수 있습니다(무보관 설정은 적용하지 않았습니다).",
+                contact: "dsar@openai.com",
+                purpose: "나의 이야기 초상 그림 제작(시범 기간에는 온순간이 정한 분께만)",
+                items: "직접 고른 사진 속 그분 부분(잘라낸 이미지) · 고른 기록 문장 · 부르는 이름. 다른 기록은 전달되지 않습니다.",
+                when: "해당 기능을 쓸 때 암호화된 통신으로 전송",
+                keep: "모델 학습에 쓰이지 않으며, 악용 방지를 위해 OpenAI가 최대 30일 보관할 수 있습니다(무보관 설정은 적용하지 않았습니다).",
+                refuse: "초상을 만들지 않으면 전송되지 않습니다.",
               },
               {
                 name: "Resend (미국)",
-                purpose: "아침 회귀·기록 캡슐 이메일 발송. 이메일 주소와 메일 본문(전날 남긴 문장 한 줄, 캡슐을 봉인한 날짜와 장소 이름)이 전달됩니다. 기록이 담긴 메일은 이메일 소유를 확인한 계정에만 보냅니다.",
+                contact: "support@resend.com",
+                purpose: "아침 회귀 · 기록 캡슐 등 이메일 발송",
+                items: "이메일 주소와 메일 본문(전날 남긴 문장 한 줄, 캡슐을 봉인한 날짜와 장소 이름). 기록이 담긴 메일은 이메일 소유를 확인한 계정에만 보냅니다.",
+                when: "메일을 보낼 때 암호화된 통신으로 전송",
+                keep: "Resend의 개인정보 처리방침에 따름",
+                refuse: "메일 하단 링크에서 수신을 거부하면 보내지 않습니다.",
               },
               {
                 name: "Vercel (미국)",
-                purpose: "앱과 웹사이트 호스팅. 요청을 처리하는 동안 기록 내용이 서버를 거치며, 기록은 Supabase에 암호화해 저장됩니다.",
+                contact: "privacy@vercel.com",
+                purpose: "앱과 웹사이트 호스팅",
+                items: "접속 정보와, 요청을 처리하는 동안 서버를 거치는 기록 내용. 기록은 Supabase에 저장됩니다.",
+                when: "서비스에 접속할 때 암호화된 통신으로 전송",
+                keep: "기록 내용은 요청을 처리하는 동안 · 접속 정보는 Vercel의 개인정보 처리방침에 따름",
+                refuse: "서비스 제공에 꼭 필요한 처리여서, 원하지 않으면 이용을 멈추고 계정을 삭제할 수 있습니다.",
               },
               {
-                name: "Cloudflare Turnstile (미국)",
-                purpose: "가입·로그인·비밀번호 재설정 요청 시 자동화된 접근 방지. 기기·브라우저 신호가 처리되며, 이메일 주소나 기록은 전달되지 않습니다.",
+                name: "Cloudflare — Turnstile (미국)",
+                contact: "privacyquestions@cloudflare.com",
+                purpose: "가입 · 로그인 · 비밀번호 재설정 때 자동화된 접근 방지",
+                items: "기기 · 브라우저 신호. 이메일 주소나 기록은 전달되지 않습니다.",
+                when: "가입 · 로그인 화면을 쓸 때 암호화된 통신으로 전송",
+                keep: "Cloudflare의 개인정보 처리방침에 따름",
+                refuse: "가입 · 로그인에 꼭 필요한 처리여서, 거부하면 가입 · 로그인을 할 수 없습니다.",
               },
-            ].map(({ name, purpose }) => (
-              <div key={name}>
-                <p className="font-medium text-coffee-deep">{name}</p>
-                <p>{purpose}</p>
+            ].map((x) => (
+              <div key={x.name}>
+                <p className="font-medium text-coffee-deep">{x.name}</p>
+                <dl className="mt-2 space-y-1.5">
+                  {[["맡기는 일", x.purpose], ["이전 항목", x.items], ["시기 · 방법", x.when], ["보유 기간", x.keep], ["거부 방법 · 효과", x.refuse], ["연락처", x.contact]].map(([k, v]) => (
+                    <div key={k} className="sm:flex sm:gap-3">
+                      <dt className="shrink-0 text-wood-natural sm:w-28">{k}</dt>
+                      <dd className="min-w-0 [overflow-wrap:anywhere]">{v}</dd>
+                    </div>
+                  ))}
+                </dl>
               </div>
             ))}
           </div>
+          <p className="mt-8 text-[14px] text-coffee-deep/80 leading-relaxed">
+            카카오 로그인을 고르면 로그인 확인을 위해 카카오(국내)와 정보를 주고받습니다. 이메일로 가입하면 카카오와 주고받지 않습니다.
+          </p>
         </section>
 
         <hr className="hairline" />
@@ -300,6 +385,20 @@ export default function PrivacyPage() {
                 있으며, 현재 운영 기준 최대 35일 내 순차적으로 파기됩니다. 백업 보존 기간이
                 변경되는 경우 본 방침에 반영합니다.
               </p>
+              <ul className="mt-3 space-y-2">
+                {[
+                  "함께 만드는 이야기 선물의 글 · 선물을 받은 분의 답장: 준비하거나 보낸 분이 계정을 유지하는 동안",
+                  "선물에 담은 목소리 · 사진: 계정을 유지하는 동안, 또는 직접 지울 때까지",
+                  "서비스 이용 기록(글 내용 없음): 계정을 유지하는 동안",
+                  "AI 사용량 기록(종류 · 시각 · 사용량, 글 내용 없음): 계정을 삭제하면 사용자와의 연결을 끊고 남깁니다",
+                  "미리 신청: 안내가 끝난 뒤 1년",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2">
+                    <span className="mt-0.5 text-wood-natural/50 shrink-0">—</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
             <div>
               <p className="mb-1 font-medium text-coffee-deep">열람 · 정정 · 처리정지 요청</p>
