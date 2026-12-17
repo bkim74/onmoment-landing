@@ -78,3 +78,24 @@
 .omc-open{background:var(--omc-sheet);border-radius:18px;box-shadow:var(--omc-shadow);padding:18px;display:flex;flex-direction:column;gap:10px}
 .omc-slot{border:1.5px dashed var(--omc-ink4);border-radius:14px;padding:10px 14px;font-size:15px;line-height:24px;color:var(--omc-ink2)}
 @media (prefers-reduced-motion: reduce){.omc-btn{transition:none}}
+
+/* 칠순 문 — 세 질문 · 내 글과 건넬 글 두 쪽 · 부탁말(12-17) */
+.omc-asks{flex-wrap:wrap}
+.omc-two{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:560px){.omc-two{grid-template-columns:1fr 1fr}}
+.omc-two .omc-card.ch{min-height:200px}
+.omc-pick{display:flex;align-items:flex-start;gap:12px;width:100%;min-height:48px;padding:6px 0;border:0;background:transparent;color:var(--omc-ink);text-align:left;cursor:pointer}
+.omc-box{display:grid;place-items:center;flex:none;width:26px;height:26px;margin-top:4px;border:1.5px solid var(--omc-ink3);border-radius:7px;font-size:17px;line-height:1}
+.omc-pick[aria-checked="true"] .omc-box{background:var(--omc-btn);color:var(--omc-btn-on);border-color:var(--omc-btn)}
+.omc-date{min-height:52px;width:100%;border-radius:14px;border:1.5px solid var(--omc-ink4);background:var(--omc-sheet);color:var(--omc-ink);padding:0 16px;font-size:17px;font-family:inherit}
+.omc-ask{white-space:pre-line;font-size:17px;line-height:30px}
+button.omc-btn{width:100%;border:0;font-family:inherit;cursor:pointer}
+.omc-btn-quiet{background:var(--omc-tint);color:var(--omc-ink)}
+.omc-pill:disabled{opacity:.45;cursor:default}
+.omc-link{display:inline-flex;align-items:center}
+.omc-sample{justify-content:center;min-height:300px}
+.omc-page:focus{outline:none}
+.omc-pill-row{flex-wrap:wrap}
+.omc h2,.omc-page[data-ch-confirm]{scroll-margin-top:84px}
+.omc-two .omc-serif18,.omc-two .omc-serif20,.omc-two .omc-serif26,.omc-ask{white-space:pre-wrap;overflow-wrap:anywhere}
+.omc h1,.omc h2,.omc p,.omc button{overflow-wrap:break-word}
