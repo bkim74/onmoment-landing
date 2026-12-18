@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { RECORDS } from "@/lib/landing/siteMap";
 
 // 코어 해 보기 (시안 Main 12-07) — 상태만 · AI · 서버 호출 없음. 적은 줄은 이 기기(localStorage 'omc:line')에만.
 const APP = process.env.NEXT_PUBLIC_APP_ORIGIN ?? "https://app.onmoment.kr";
@@ -8,11 +9,12 @@ const FIRST_Q = "오늘, 마음에 남은 한 줄은요?";
 const FIRST_EX = "엄마 걸음이 오늘은 조금 느렸다. 나도 천천히 걸었다.";
 const FIRST_PH = "엄마 걸음이 오늘은 조금 느렸다";
 
-type Door = { key: string; label: string; q?: string; ex?: string };
+type Door = { key: string; label: string; q?: string; ex?: string; href?: string };
 const GROUPS: { name: string; dot: string; doors: Door[] }[] = [
   { name: "너에게", dot: "var(--omc-somok)", doors: [
-    { key: "parents", label: "엄마 칠순 · 부모님 생신이 다가와요" },
+    { key: "parents", label: "엄마 칠순 · 부모님 생신이 다가와요", href: "/new/parents/" },
     { key: "beginnings", label: "아이의 첫돌 · 입학을 남겨 주고 싶어요", q: "그 아이의 첫 장면 하나는요?", ex: "처음 '엄마' 한 날, 너는 숟가락을 쥐고 있었어" },
+    { key: "teen", label: "사춘기 아이와 마음을 나눠요", href: "/gift/teen/" }, // 사춘기는 독립 랜딩과 두 갈래를 그대로(인박스 AZ §5)
     { key: "couple", label: "결혼 · 기념일에 마음을 건네요", q: "둘만 아는 사소한 반복 하나는요?", ex: "우리는 늘 마지막 한 입을 서로에게 미룬다" },
     { key: "retire", label: "떠나는 동료를 보내요", q: "그분과 일하며 본 동작 하나는요?", ex: "부장님은 회의 전에 늘 창문을 한 뼘 여셨다" },
     { key: "remember", label: "떠나신 분을 기려요", q: "그분이 남긴 습관 하나는요?", ex: "할머니는 사탕을 꼭 두 개씩 쥐여 주셨다" } ] },
@@ -115,8 +117,8 @@ export default function CoreTry() {
               {g.doors.map((d, di) => {
                 const first = gi === 0 && di === 0;
                 const cls = `omc-door${first ? " first" : ""}`;
-                return d.key === "parents" ? (
-                  <a key={d.key} href="/new/parents/" className={cls}>{d.label}<span aria-hidden="true">›</span></a>
+                return d.href ? (
+                  <a key={d.key} href={d.href} className={cls}>{d.label}<span aria-hidden="true">›</span></a>
                 ) : (
                   <button key={d.key} type="button" className={cls} onClick={() => pick(d)}>{d.label}<span aria-hidden="true">›</span></button>
                 );
@@ -129,6 +131,7 @@ export default function CoreTry() {
           <p>언제, 얼마나 쓸지 내가 정해요. 오지 않는 날도 그대로 괜찮아요.</p>
           <p>내가 고른 줄만, 내가 고른 분께 건네져요.</p>
           <p>기록하고 다시 읽는 일은 늘 열려 있어요. AI와 함께 짓는 자리와 실물은 함께해 주시는 마음으로 이어 가요.</p>
+          <p><a className="omx-quiet" href={RECORDS} data-app-link>이미 쓰고 있어요 · 내 기록 →</a></p>{/* 지금 첫 화면에서 이어받음 */}
         </section>
         <div style={{ height: 40 }} />
       </div>
