@@ -26,7 +26,7 @@ export default function GiftForms() {
       </section>
 
       <section className="omx-sec" aria-labelledby="omx-fm-now">
-        <p className="omx-eyebrow">시범 운영 중 · 누구나 무료</p>
+        <p className="omx-eyebrow">시범 운영 중 · 누구나 함께</p>
         <h2 id="omx-fm-now">지금 바로 만들 수 있어요</h2>
         <p className="omx-sec-note">실제 온순간 화면이에요. 이야기와 이름은 가상 예시예요.</p>
         <ul className="omx-forms-now">{NOW.map((f) => (

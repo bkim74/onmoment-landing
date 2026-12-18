@@ -512,7 +512,7 @@ export default function StoryPage() {
             오늘이 선물이 되도록, 그렇게 살아가는 너와 나
           </p>
           <p className="mt-4 text-[11px] text-wood-natural/40">
-            누구나 무료로 써 보는 시범 운영 중이에요. 남긴 기록은 정식 서비스로 그대로 이어져요.
+            시범 운영 중이라, 지금은 온순간이 모두 선물로 열어 두었어요. 남긴 기록은 정식 서비스로 그대로 이어져요.
           </p>
         </section>
       </main>

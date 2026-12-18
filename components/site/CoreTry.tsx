@@ -128,7 +128,7 @@ export default function CoreTry() {
         <section className="omc-trust" aria-label="믿음 세 줄">
           <p>언제, 얼마나 쓸지 내가 정해요. 오지 않는 날도 그대로 괜찮아요.</p>
           <p>내가 고른 줄만, 내가 고른 분께 건네져요.</p>
-          <p>기본은 무료예요. AI와 함께 짓는 자리와 실물만 값이 있어요.</p>
+          <p>기록하고 다시 읽는 일은 늘 열려 있어요. AI와 함께 짓는 자리와 실물은 함께해 주시는 마음으로 이어 가요.</p>
         </section>
         <div style={{ height: 40 }} />
       </div>
