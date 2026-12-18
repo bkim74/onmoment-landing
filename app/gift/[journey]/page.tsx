@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import data from "@/lib/landing/giftV5.json";
 import { JourneyPage } from "@/components/site/GiftPages";
+import ChilsunDoor from "@/components/site/ChilsunDoor";
 import { JOURNEY_VIEWS } from "@/lib/landing/features";
 
 // 이야기 선물 — 일곱 여정 각각의 랜딩(시안 v5): /gift/parents/ · retire · beginnings · couple · together · self · remember
@@ -30,5 +31,5 @@ export default async function GiftJourneyPage({ params }: { params: Promise<{ jo
   if (!META[journey]) notFound();
   const j = JOURNEY_VIEWS.find((x) => x.key === journey);
   if (!j) notFound();
-  return <JourneyPage j={j} />;
+  return j.key === "parents" ? <><ChilsunDoor /><JourneyPage j={j} /></> : <JourneyPage j={j} />; // 칠순 문(12-09 /new/parents/ 에서 옮김)
 }

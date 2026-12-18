@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { MAIN_JOURNEYS, SELF_SIDE } from "@/lib/landing/oneMain";
 import { getPackages } from "@/lib/landing/packages";
-import HomeStart from "@/components/site/HomeStart";
+import CoreTry from "@/components/site/CoreTry";
 import WhoMap from "@/components/site/WhoMap";
 import TwoViews from "@/components/site/TwoViews";
 import OneStory from "@/components/site/OneStory";
@@ -52,7 +52,7 @@ export default function Home() {
             {/* 첫 화면(11-30 고객 피드백 · 시안 D 범님 승인) — 왜 · 세 걸음 그림 · 바로 시작. 둘러볼 분은 누구에게(B) · 1분 둘러보기(A) · 머리의 지도(C) */}
             {/* 11-30 범님 '첫 페이지 최선으로': 다섯 구역 — 세 문(첫 화면) → 직접 눌러 보는 깨달음 → 누구와 → 하나의 이야기 → 물음 · 마무리.
                 1분 둘러보기 · 내 말이 남는 과정 · 할 수 있는 것은 각 길의 페이지(오늘 한 장 · 간직하는 한 장 · 함께 쓰는 법)에 있다 */}
-            <HomeStart />
+            <CoreTry />{/* 첫 화면 = 한 줄 해 보기(12-05 랜딩 기획 · 12-09 /new/ 에서 범님이 보고 정함) */}
             <TwoViews />
             <WhoMap />
             <OneStory image />
