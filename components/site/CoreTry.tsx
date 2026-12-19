@@ -9,7 +9,7 @@ const FIRST_Q = "오늘, 마음에 남은 한 줄은요?";
 const FIRST_EX = "엄마 걸음이 오늘은 조금 느렸다. 나도 천천히 걸었다.";
 const FIRST_PH = "엄마 걸음이 오늘은 조금 느렸다";
 
-type Door = { key: string; label: string; q?: string; ex?: string; href?: string };
+type Door = { key: string; label: string; q?: string; ex?: string; href?: string; /** 고른 뒤 '앱에서는 이렇게 이어져요' 한두 줄 — 지금 앱에 있는 것만 */ then?: string[] };
 const GROUPS: { name: string; dot: string; doors: Door[] }[] = [
   { name: "너에게", dot: "var(--omc-somok)", doors: [
     { key: "parents", label: "엄마 칠순 · 부모님 생신이 다가와요", href: "/new/parents/" },
@@ -20,7 +20,8 @@ const GROUPS: { name: string; dot: string; doors: Door[] }[] = [
     { key: "remember", label: "떠나신 분을 기려요", q: "그분이 남긴 습관 하나는요?", ex: "할머니는 사탕을 꼭 두 개씩 쥐여 주셨다" } ] },
   { name: "우리에게", dot: "var(--omc-jjok)", doors: [
     { key: "together", label: "칠순 · 결혼 · 송별 자리를 함께 준비해요", q: "그분께 건넬 내 한 줄은요?", ex: "아버지, 정류장까지 늘 바래다주셔서 고마웠어요" },
-    { key: "qt", label: "목장 · QT에서 말씀을 나눠요", q: "오늘 말씀에서 마음에 남은 한 줄은요?", ex: "오늘은 '두려워하지 말라'가 오래 남았다" },
+    { key: "qt", label: "목장 · QT에서 말씀을 나눠요", q: "오늘 말씀에서 마음에 남은 한 줄은요?", ex: "오늘은 '두려워하지 말라'가 오래 남았다",
+      then: ["모임 방에서 받은 링크 하나를 단톡방에 두면, 날마다 그 링크로 오늘 한 줄을 적어요. 적은 줄은 내 기록에 쌓이고, 모임 분들과 방에서 함께 봐요.", "기도제목에는 '기도했어요'를 누를 수 있어요. 함께 기도한 분은 쓴 분만 봐요."] },
     { key: "reading", label: "독서모임에서 밑줄을 나눠요", q: "이번 책에서 밑줄 그은 한 줄은요?", ex: "같은 쪽에 우리 셋이 다른 줄을 그었다" },
     { key: "learn", label: "상담 · 교육에서 배운 걸 남겨요", q: "오늘 나에게만 남길 한 줄은요?", ex: "말하지 못한 한 줄을 오늘은 적어 두었다" } ] },
   { name: "받은 분", dot: "var(--omc-ssuk)", doors: [
@@ -89,6 +90,7 @@ export default function CoreTry() {
             <span className="omc-t15">내가 쓴 그대로 · 먹으로 남긴 한 장</span>
           </div>
 
+          {door?.then && <div className="omc-then" data-door-then>{door.then.map((x) => <p key={x} className="omc-t15">{x}</p>)}</div>}
           <a href={href} className="omc-btn">이 줄로 시작하기</a>
           <p className="omc-t15">앱이 열리면 이 줄이 이미 들어가 있어요. 가입은 카드를 간직할 때 해요. 그전에는 이 기기에만 머물러요.</p>
           <button type="button" className="omc-text" onClick={() => setLeft(true)}>오늘은 여기까지</button>
