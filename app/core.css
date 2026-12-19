@@ -99,3 +99,5 @@ button.omc-btn{width:100%;border:0;font-family:inherit;cursor:pointer}
 .omc h2,.omc-page[data-ch-confirm]{scroll-margin-top:84px}
 .omc-two .omc-serif18,.omc-two .omc-serif20,.omc-two .omc-serif26,.omc-ask{white-space:pre-wrap;overflow-wrap:anywhere}
 .omc h1,.omc h2,.omc p,.omc button{overflow-wrap:break-word}
+.omc-then{display:flex;flex-direction:column;gap:6px;padding:12px 14px;border-left:2px solid var(--omc-jjok);margin:2px 0 4px}
+.omc-then .omc-t15{color:var(--omc-ink2);line-height:1.65}

@@ -135,6 +135,12 @@ export default function ChilsunDoor() {
           <p className="omc-t17">휴대폰으로 열어 드려도 되고, A5 종이로 뽑아 손에 쥐여 드려도 돼요.</p>
         </section>
 
+        <section className="omc-sec" style={{ paddingTop: 48 }} aria-labelledby="omc-ch-days" data-ch-days>
+          <h2 id="omc-ch-days">생신 날짜는, 한 번만 적어 두어요</h2>
+          <p className="omc-t17">앱의 나 탭 &lsquo;소중한 날들&rsquo;에 {who} 생신을 적어 두면, 음력이어도 해마다 그해 날짜로 맞춰 두어요.</p>
+          <p className="omc-t17">그날 아침에는 {who}를 떠올리는 물음 하나가 와요. 적은 줄은 {who}께 건네도 되고, 나에게만 두어도 돼요.</p>
+        </section>
+
         <section className="omc-trust" style={{ paddingTop: 48 }} aria-label="믿음 두 줄">
           <p>고른 줄만, 고른 분께 건네져요.</p>
           <p>기록하고 다시 읽는 일은 늘 열려 있어요. AI와 함께 짓는 자리와 실물 책은 함께해 주시는 마음으로 이어 가요.</p>
